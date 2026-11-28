@@ -88,3 +88,11 @@ test('الخطة المحفوظة تقبل الجدول المعدّل ووقت 
   assert.equal(saved.depart_time, '08:30');
   assert.equal(saved.days.length, days.length);
 });
+
+test('روابط البحث عن الرحلات بالاسم الإنجليزي للمدينة', async () => {
+  const {tourSearchLinks, cityTours} = await import('../lib/tours.ts');
+  const links = tourSearchLinks('فاركالا');
+  assert.equal(links.length, 3);
+  assert.match(links[0].url, /viator\.com.*Varkala/);
+  assert.deepEqual(cityTours('IN', 'فاركالا'), []);
+});

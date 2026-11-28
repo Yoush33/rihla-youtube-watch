@@ -60,3 +60,19 @@
 .miles-line small { color: var(--muted); }
 .trip-plan-dates { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
 .trip-plan-dates label { margin: 0; }
+
+.city-tours { display: grid; gap: 10px; }
+.city-tours h3 { margin: 0; display: flex; align-items: center; gap: 8px; }
+.city-tours ul { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.city-tours li { display: grid; grid-template-columns: 112px minmax(0,1fr); gap: 12px; padding: 10px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.city-tours li:not(:has(img)) { grid-template-columns: minmax(0,1fr); }
+.city-tours img { width: 112px; height: 84px; object-fit: cover; border-radius: 10px; }
+.city-tour-body { display: grid; gap: 4px; min-width: 0; }
+.city-tour-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; color: var(--muted); align-items: center; }
+.city-tour-meta b { color: #1b6b45; }
+.city-tour-free { color: #135c3b; background: #ddefe6; padding: 1px 8px; border-radius: 8px; }
+.city-tour-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.city-tour-book { display: inline-flex; align-items: center; gap: 4px; padding: 8px 14px; min-height: 40px; border-radius: 10px; background: #a9531a; color: #fff; text-decoration: none; font-weight: 700; }
+.city-tour-book:hover { color: #fff; background: #8f4515; }
+.city-tour-links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 0; font-size: 14px; }
+@media (max-width: 520px) { .city-tours li { grid-template-columns: 84px minmax(0,1fr); } .city-tours img { width: 84px; height: 70px; } }
