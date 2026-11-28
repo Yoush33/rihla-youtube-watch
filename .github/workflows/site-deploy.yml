@@ -2,7 +2,9 @@ name: نشر موقع رحلة على Cloudflare
 on:
   push:
     branches: [main]
-    paths: ["site/**", ".github/workflows/site-deploy.yml"]
+    paths: ["site/**", "tours.py", ".github/workflows/site-deploy.yml"]
+  schedule:
+    - cron: "37 2 * * 3"   # كل أربعاء: يسحب رحلات Viator من جديد وينشر
   workflow_dispatch: {}
 concurrency: site-deploy
 permissions:
@@ -32,6 +34,12 @@ jobs:
         run: node --test tests/*.test.mjs
       - name: فحص الأنواع
         run: pnpm exec tsc --noEmit --incremental false
+      - name: رحلات Viator (تنسحب وقت النشر بس، وما تنحفظ في المستودع حسب شروط Viator)
+        working-directory: .
+        continue-on-error: true
+        env:
+          VIATOR_API_KEY: ${{ secrets.VIATOR_API_KEY }}
+        run: python3 tours.py
       - name: البناء
         run: pnpm build
       - name: تأكد إن المفاتيح موجودة
