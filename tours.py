@@ -56,6 +56,12 @@ def plan_cities():
 def pick_destination(city, destinations):
     by_name = [d for d in destinations if d.get("name", "").lower() == city["en"].lower()]
     if city["lat"] is not None:
+        # اسم مطابق قريب (لين 150 كم) أولى من وجهة ثانية أقرب، مثل غوا
+        close_named = [(km((city["lat"], city["lng"]), (d["center"]["latitude"], d["center"]["longitude"])), d)
+                       for d in by_name if (d.get("center") or {}).get("latitude") is not None]
+        close_named = [n for n in close_named if n[0] <= 150]
+        if close_named:
+            return sorted(close_named, key=lambda n: n[0])[0][1]
         near = []
         for d in destinations:
             c = d.get("center") or {}
