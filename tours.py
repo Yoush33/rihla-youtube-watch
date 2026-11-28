@@ -73,6 +73,20 @@ def pick_destination(city, destinations):
     return by_name[0] if by_name else None
 
 
+def belongs(product, dest_id, parents):
+    """الرحلة لازم تكون في الوجهة نفسها أو وحدة تحتها، مو مدينة بعيدة في نفس الدولة."""
+    for ref in product.get("destinations") or []:
+        raw = str(ref.get("ref", "")).lstrip("d")
+        if not raw.isdigit():
+            continue
+        node, hops = int(raw), 0
+        while node and hops < 8:
+            if node == int(dest_id):
+                return True
+            node, hops = parents.get(node), hops + 1
+    return False
+
+
 def minutes(duration):
     if not duration:
         return None
@@ -109,6 +123,7 @@ def main():
     dest = call("GET", "/destinations")
     destinations = dest.get("destinations", dest if isinstance(dest, list) else [])
     print("وجهات Viator:", len(destinations))
+    parents = {int(d["destinationId"]): d.get("parentDestinationId") for d in destinations if d.get("destinationId")}
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"cities": {}}
     out = {"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
            "source": "Viator Partner API", "cities": {}}
@@ -130,7 +145,10 @@ def main():
             if key in old.get("cities", {}):
                 out["cities"][key] = old["cities"][key]
             continue
-        tours = [to_tour(p) for p in res.get("products", []) if p.get("productUrl")]
+        products = res.get("products", [])
+        local = [p for p in products if belongs(p, d["destinationId"], parents)]
+        print(f"{key}: {d.get('name')} ({d.get('type')} #{d['destinationId']}) · نتائج {len(products)} · داخل الوجهة {len(local)}")
+        tours = [to_tour(p) for p in local if p.get("productUrl")]
         # الأعلى تقييمًا مع عدد مراجعات معقول
         tours = sorted([t for t in tours if t["reviews"] >= 20] or tours, key=lambda t: (-(t["rating"] or 0), -t["reviews"]))[:PER_CITY]
         out["cities"][key] = {"destination": d.get("name"), "tours": tours}
