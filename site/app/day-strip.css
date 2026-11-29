@@ -76,3 +76,35 @@
 .city-tour-book:hover { color: #fff; background: #8f4515; }
 .city-tour-links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 0; font-size: 14px; }
 @media (max-width: 520px) { .city-tours li { grid-template-columns: 84px minmax(0,1fr); } .city-tours img { width: 84px; height: 70px; } }
+
+.food-guide { display: grid; gap: 12px; min-width: 0; }
+.food-guide h2, .food-guide h3 { margin: 0; display: flex; align-items: center; gap: 8px; }
+.food-filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+.food-filters label { margin: 0; font-size: 14px; }
+.food-filters select { margin: 0; width: auto; }
+.food-show-hidden { display: inline-flex; align-items: center; gap: 6px; }
+.food-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.food-place { display: grid; gap: 6px; align-content: start; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.food-place[data-hidden="true"] { opacity: .55; }
+.food-place-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.food-place-head strong { flex: 1 1 auto; }
+.food-halal { font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 8px; background: #f1ece3; color: #3b4a4f; }
+.food-halal[data-level="certified"] { background: #ddefe6; color: #135c3b; }
+.food-halal[data-level="muslim_owned"] { background: #e3efee; color: #0f5c5a; }
+.food-halal[data-level="halal_options"] { background: #fbebd7; color: #8a4a12; }
+.food-halal[data-level="unverified"] { background: #f6e1df; color: #8f2a1f; }
+.food-halal-note { color: var(--muted); }
+.food-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; color: var(--muted); align-items: center; }
+.food-opinions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.food-opinions ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 3px; font-size: 13px; }
+.food-opinions ul:first-child li { color: #1b6b45; }
+.food-opinions ul:last-child li { color: #8f2a1f; }
+.food-actions { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; }
+.food-actions button { min-height: 36px; padding: 4px 10px; font-size: 13px; display: inline-flex; align-items: center; gap: 4px; }
+.food-actions a { display: inline-flex; align-items: center; gap: 3px; }
+.food-cities { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+.food-cities button { flex: 0 0 auto; display: grid; gap: 0; padding: 8px 14px; border-radius: 12px; background: #fff; color: #1f2a2e; border: 1px solid var(--line); }
+.food-cities button small { color: var(--muted); font-size: 12px; }
+.food-cities button[aria-selected="true"] { background: #0f5c5a; color: #fff; border-color: #0f5c5a; }
+.food-cities button[aria-selected="true"] small { color: #e3efee; }
+@media (max-width: 520px) { .food-opinions { grid-template-columns: 1fr; } }

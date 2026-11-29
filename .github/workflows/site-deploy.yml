@@ -2,7 +2,7 @@ name: نشر موقع رحلة على Cloudflare
 on:
   push:
     branches: [main]
-    paths: ["site/**", "tours.py", ".github/workflows/site-deploy.yml"]
+    paths: ["site/**", "tours.py", "food_merge.py", "data/food/**", ".github/workflows/site-deploy.yml"]
   schedule:
     - cron: "37 2 * * 3"   # كل أربعاء: يسحب رحلات Viator من جديد وينشر
   workflow_dispatch: {}
@@ -40,6 +40,9 @@ jobs:
         env:
           VIATOR_API_KEY: ${{ secrets.VIATOR_API_KEY }}
         run: python3 tours.py
+      - name: المدن والأكل الحلال
+        working-directory: .
+        run: python3 food_merge.py
       - name: البناء
         run: pnpm build
       - name: تأكد إن المفاتيح موجودة

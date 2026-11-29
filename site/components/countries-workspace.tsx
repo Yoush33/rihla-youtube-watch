@@ -1,5 +1,6 @@
 'use client';
 
+import {CountryFood} from './food-guide';
 import {useMemo, useRef, useState} from 'react';
 import {Globe2, Map as MapIcon, Search} from 'lucide-react';
 import '../app/countries-visual.css';
@@ -208,6 +209,7 @@ export function CountriesWorkspace({code, travelMonth, tripStart, tripEnd, memor
           </details>
         </div>
         {countryCatalog(selected) && <CountryGuidePanel key={selected} code={selected} month={travelMonth} start={tripStart} end={tripEnd}/>}
+        <CountryFood key={'food-' + selected} code={selected}/>
         {countries.has(selected) ? <CountryPackageGuide key={'data-'+selected} code={selected} travelMonth={travelMonth} tripStart={tripStart}
           tripEnd={tripEnd} youtubeReviews={youtubeReviews} onYoutubeReview={onYoutubeReview}/> :
           <p className="notice">ما فيه بيانات للطقس والتأشيرة في ملف الدول لـ{country.name}.</p>}

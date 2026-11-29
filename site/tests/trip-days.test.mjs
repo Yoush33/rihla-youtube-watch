@@ -96,3 +96,17 @@ test('روابط البحث عن الرحلات بالاسم الإنجليزي 
   assert.match(links[0].url, /viator\.com.*Varkala/);
   assert.deepEqual(cityTours('IN', 'فاركالا'), []);
 });
+
+test('الأكل الحلال: الفلتر يخفي الأقل توثيقًا، والمفضل أول، والمخفي يختفي', async () => {
+  const {visiblePlaces, placeKey} = await import('../lib/food.ts');
+  const places = [
+    {name:'A', type:'restaurant', halal:'halal_options', rating:4.9},
+    {name:'B', type:'restaurant', halal:'certified', rating:4.2},
+    {name:'C', type:'cafe', halal:'muslim_owned', rating:4.6},
+    {name:'D', type:'cafe', halal:'unverified', rating:5},
+  ];
+  const base = {minHalal:'muslim_owned', hidden:[], favorites:[]};
+  assert.deepEqual(visiblePlaces('x', places, base).map(p => p.name), ['B', 'C']);
+  assert.deepEqual(visiblePlaces('x', places, {...base, favorites:[placeKey('x', places[0])]}).map(p => p.name), ['A', 'B', 'C']);
+  assert.deepEqual(visiblePlaces('x', places, {...base, hidden:[placeKey('x', places[1])]}).map(p => p.name), ['C']);
+});

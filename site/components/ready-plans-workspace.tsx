@@ -20,6 +20,7 @@ import {ReadyRouteMaps} from './ready-route-maps';
 import {AddToDayButton, DayStrip, TripEvents, type AddToDay} from './day-strip';
 import {MilesLine} from './miles-line';
 import {CityTours} from './city-tours';
+import {CityFood} from './food-guide';
 import {cityWithCountry} from '../lib/place-label';
 import {defaultDayItems, mergeDays, newItemId, tripDays, type DayList, type TripDay} from '../lib/trip-days';
 
@@ -147,6 +148,7 @@ function StopCard({stop, country, nights, canAdd, onNight, days, onAdd}: {
       </a>}
       <details className="ready-people"><summary>كلام الناس</summary><CommunityTips tips={tips}/></details>
       <StopPlaces stop={stop} country={country} tips={tips} days={days} onAdd={onAdd}/>
+      <CityFood country={country} city={stop.city} days={days} onAdd={onAdd}/>
       <CityTours city={stop.city} country={country} days={days} onAdd={onAdd}/>
     </div>
   </article>;

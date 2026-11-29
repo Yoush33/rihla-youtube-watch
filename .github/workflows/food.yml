@@ -6,7 +6,7 @@ on:
     inputs:
       calls:
         description: "عدد الطلبات في هالتشغيل"
-        default: "60"
+        default: "8"
 permissions:
   contents: write
   actions: write
@@ -21,7 +21,7 @@ jobs:
       - run: python food.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          FOOD_CALLS: ${{ inputs.calls || '60' }}
+          FOOD_CALLS: ${{ inputs.calls || '8' }}
       - name: حفظ ونشر
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
