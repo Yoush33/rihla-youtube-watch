@@ -108,3 +108,11 @@
 .food-cities button[aria-selected="true"] { background: #0f5c5a; color: #fff; border-color: #0f5c5a; }
 .food-cities button[aria-selected="true"] small { color: #e3efee; }
 @media (max-width: 520px) { .food-opinions { grid-template-columns: 1fr; } }
+
+.food-meals { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.food-meals button { min-height: 40px; padding: 4px 14px; }
+.food-meals button[aria-pressed="true"] { background: var(--teal); color: #fff; border-color: var(--teal); }
+.food-estimate { margin: 4px 0 8px; padding: 8px 12px; border-radius: 12px; background: #e5f0ef; }
+.food-verified { display: inline-flex; align-items: center; gap: 4px; padding: 1px 8px; border-radius: 10px; font-size: .8rem; background: #ddefe6; color: #135c3b; }
+.food-verified[data-pending="true"] { background: #fbebd7; color: #8a4a12; }
+.food-halal[data-level="needs_check"] { background: #fbebd7; color: #8a4a12; }

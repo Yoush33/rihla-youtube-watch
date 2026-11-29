@@ -110,3 +110,16 @@ test('الأكل الحلال: الفلتر يخفي الأقل توثيقًا،
   assert.deepEqual(visiblePlaces('x', places, {...base, favorites:[placeKey('x', places[0])]}).map(p => p.name), ['A', 'B', 'C']);
   assert.deepEqual(visiblePlaces('x', places, {...base, hidden:[placeKey('x', places[1])]}).map(p => p.name), ['C']);
 });
+
+test('food: daily estimate by meal medians and needs_check level', async () => {
+  const {dailyFoodEstimate, halalRank} = await import('../lib/food.ts');
+  const est = dailyFoodEstimate([
+    {name:'a', type:'restaurant', halal:'certified', meal:'breakfast', price_pp_sar:40},
+    {name:'b', type:'restaurant', halal:'certified', meal:'breakfast', price_pp_sar:60},
+    {name:'c', type:'restaurant', halal:'certified', meal:'dinner', price_pp_sar:100},
+  ]);
+  assert.equal(est.total, 140);
+  assert.equal(est.complete, false);
+  assert.equal(dailyFoodEstimate([{name:'x', type:'cafe', halal:'certified'}]), null);
+  assert.ok(halalRank.needs_check > halalRank.halal_options && halalRank.needs_check < halalRank.unverified);
+});

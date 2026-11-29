@@ -12,7 +12,8 @@ import sys
 HERE = pathlib.Path(__file__).parent
 SRC = HERE / "data" / "food"
 OUT = HERE / "site" / "lib" / "food.json"
-LEVELS = {"certified", "muslim_owned", "halal_options", "unverified"}
+LEVELS = {"certified", "muslim_owned", "halal_options", "needs_check", "unverified"}
+MEALS = {"breakfast", "lunch", "dinner"}
 
 
 def clean_place(p):
@@ -22,11 +23,16 @@ def clean_place(p):
     num = lambda v: v if isinstance(v, (int, float)) else None
     lst = lambda v: [str(x)[:160] for x in v][:3] if isinstance(v, list) else []
     url = p.get("maps_url") if isinstance(p.get("maps_url"), str) and p["maps_url"].startswith("http") else None
+    site = p.get("website") if isinstance(p.get("website"), str) and p["website"].startswith("http") else None
     return {"name": str(p["name"])[:120], "type": "cafe" if p.get("type") == "cafe" else "restaurant",
             "cuisine": p.get("cuisine"), "rating": num(p.get("rating")), "reviews": num(p.get("reviews")),
             "price": num(p.get("price")), "area": p.get("area"), "lat": num(p.get("lat")), "lng": num(p.get("lng")),
             "maps_url": url, "halal": halal, "halal_note": p.get("halal_note"),
-            "pros": lst(p.get("pros")), "cons": lst(p.get("cons")), "must_try": p.get("must_try")}
+            "pros": lst(p.get("pros")), "cons": lst(p.get("cons")), "must_try": p.get("must_try"),
+            "meal": p.get("meal") if p.get("meal") in MEALS else None, "price_pp_sar": num(p.get("price_pp_sar")),
+            "price_pp_local": num(p.get("price_pp_local")), "currency": p.get("currency"),
+            "phone": str(p["phone"])[:40] if p.get("phone") else None, "website": site,
+            "verified": p.get("verified") if p.get("verified") in ("confirmed", "contacted") else None}
 
 
 def clean_city(c, places, checked, source):
