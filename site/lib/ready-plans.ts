@@ -6,6 +6,7 @@ import {tripCardIdSchema,type TripCardCost,type TripCards} from './trip-card-sch
 import {eligibleReadyHotelPrice,estimateReadyPlan} from './ready-plan-calculations';
 import {readyTravelMonth} from './ready-plan-saved';
 import {isRouteExcluded,type DestinationExclusions} from './destination-exclusions';
+import {baselinePrice} from './price-baseline';
 export {estimateReadyPlan,readyPlanRoute} from './ready-plan-calculations';
 export type {ReadyPlanChoice} from './ready-plan-calculations';
 export {readyCityMap,readyCityMapParts} from './ready-plan-maps';
@@ -24,9 +25,24 @@ export const readyDurationLabels:Record<ReadyDuration,string> = {
   '3-5':'٣–٥ أيام','6-8':'٦–٨ أيام','9-12':'٩–١٢ يوم','13+':'١٣ يوم فأكثر',
 };
 
-export const readyPlans:ReadyPlan[] = readyPlanSchema.array().parse(rawPlans).map(plan=>({
-  ...plan,stops:plan.stops.map(stop=>({...stop,hotel:{...stop.hotel,night_price:eligibleReadyHotelPrice(plan.id,stop.hotel.night_price)}})),
-}));
+// البنود الفاضية تتعبى بتقدير عام للدولة (مكتوب عليه «تقديري») عشان المجموع والفلترة يشتغلون.
+const fill = (price:ReadyPrice, fallback:ReturnType<typeof baselinePrice>):ReadyPrice =>
+  price.amount === null && fallback ? {...price,...fallback} : price;
+// الخطط المربوطة ببطاقات «طفشان؟» تبقى على أسعار البطاقة نفسها عشان الرقم يطابق في التبويبين.
+export const readyPlans:ReadyPlan[] = readyPlanSchema.array().parse(rawPlans).map(plan=>{
+  if (tripCardIdSchema.safeParse(plan.id).success) return {...plan,stops:plan.stops.map(stop=>({...stop,hotel:{...stop.hotel,
+    night_price:eligibleReadyHotelPrice(plan.id,stop.hotel.night_price)}}))};
+  const stopCountry = (index:number) => plan.stops[index]?.country ?? plan.country;
+  return {
+    ...plan,
+    stops:plan.stops.map((stop,index)=>({...stop,hotel:{...stop.hotel,
+      night_price:fill(eligibleReadyHotelPrice(plan.id,stop.hotel.night_price),baselinePrice(stopCountry(index),'hotel'))}})),
+    transfers:plan.transfers.map((transfer,index)=>({...transfer,price:fill(transfer.price,baselinePrice(stopCountry(Math.max(0,index - 1)),'transfer'))})),
+    cost_estimate:{...plan.cost_estimate,
+      flight:fill(plan.cost_estimate.flight,baselinePrice(stopCountry(0),'flight')),
+      daily:fill(plan.cost_estimate.daily,baselinePrice(stopCountry(0),'daily'))},
+  };
+});
 
 const cardPlanIds = new Set<string>(tripCardIdSchema.options);
 

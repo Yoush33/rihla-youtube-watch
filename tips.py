@@ -13,7 +13,7 @@ import urllib.request
 HERE = pathlib.Path(__file__).parent
 STORE = HERE / "data" / "youtube-candidates.json"
 BASE = "https://generativelanguage.googleapis.com/v1beta/"
-MINUTES_PER_RUN = 300      # 5 ساعات فيديو بكل تشغيل، تحت حد اليوم المجاني
+MINUTES_PER_RUN = 600      # 10 ساعات فيديو بكل تشغيل (بدقة فيديو منخفضة توفّر التوكنز)
 KEY = os.environ.get("GEMINI_API_KEY", "")
 
 PROMPT = """أنت تساعد مسافر سعودي من الرياض يحب رحلات الاستجمام: سكن واحد يمشي منه للفطور والطبيعة والعشاء والمساج.
@@ -52,7 +52,8 @@ def pick_models():
 def ask(model, url, dest):
     body = {"contents": [{"parts": [{"file_data": {"file_uri": url}},
                                     {"text": PROMPT.format(dest=dest)}]}],
-            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2,
+                                 "mediaResolution": "MEDIA_RESOLUTION_LOW"}}
     req = urllib.request.Request(f"{BASE}models/{model}:generateContent?key={KEY}",
                                  data=json.dumps(body).encode(), method="POST",
                                  headers={"Content-Type": "application/json"})
@@ -69,10 +70,24 @@ def main():
     store = json.loads(STORE.read_text(encoding="utf-8"))
     todo = [v for v in store["videos"].values()
             if v.get("status") != "ما ينفع" and "tips_ar" not in v and not v.get("tips_error")]
+    # الأولوية للوجهات اللي نصايحها أقل، عشان كل وجهة يصير لها شي قبل ما نكمل على الباقي
+    have = {}
+    for v in store["videos"].values():
+        if v.get("tips_ar"):
+            for d in v.get("destinations") or []:
+                have[d] = have.get(d, 0) + 1
     todo.sort(key=lambda v: -v.get("views", 0))
+    ordered = []
+    while todo:
+        v = min(todo, key=lambda x: min((have.get(d, 0) for d in x.get("destinations") or ["?"]), default=0))
+        todo.remove(v)
+        ordered.append(v)
+        for d in v.get("destinations") or []:
+            have[d] = have.get(d, 0) + 1
+    todo = ordered
     models = pick_models()
     print("الترتيب:", models[:6])
-    used = done = failed = 0
+    used = done = failed = waits = 0
     for v in todo:
         if not models:
             break
@@ -89,7 +104,12 @@ def main():
                 done += 1
                 break
             except urllib.error.HTTPError as e:
-                msg = e.read().decode(errors="ignore")[:300]
+                msg = e.read().decode(errors="ignore")[:1500]
+                if e.code == 429 and "PerDay" not in msg and waits < 3:
+                    waits += 1  # حد بالدقيقة: انتظر وكمّل بنفس الموديل
+                    print(f"{model}: حد الدقيقة، أنتظر دقيقة")
+                    time.sleep(65)
+                    continue
                 if e.code in (429, 404, 403) or (e.code == 400 and "model" in msg.lower()):
                     print(f"{model}: {e.code} {msg[:200]}")
                     models.pop(0)  # جرّب الموديل اللي بعده

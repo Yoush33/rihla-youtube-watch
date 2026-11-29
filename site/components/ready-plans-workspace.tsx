@@ -231,13 +231,22 @@ export function ReadyPlansWorkspace({initialMonth = 12, initialBudget = 5000, ca
   const [startDate,setStartDate] = useState('');
   const [departTime,setDepartTime] = useState('08:00');
   const [saved,setSaved] = useState(false);
+  const [sortBy,setSortBy] = useState<'best'|'price'|'flight'>('best');
+  const [maxHours,setMaxHours] = useState(0);
+  const [pricedOnly,setPricedOnly] = useState(false);
   const [saveError,setSaveError] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const budget = Number(budgetInput);
   const budgetValid = Number.isFinite(budget) && budget > 0 && budget <= 1_000_000_000;
   const today = todayInRiyadh();
-  const matches = budgetValid ? filterReadyPlans({type,month,duration,budget,exclusions},cards,today) : [];
-  const selected = matches.find(plan => plan.id === selectedId);
+  const allMatches = budgetValid ? filterReadyPlans({type,month,duration,budget,exclusions},cards,today) : [];
+  const priced = allMatches.map(item=>({plan:item, estimate:estimateReadyPlan(item,undefined,budget)}));
+  const shown = priced.filter(({plan:item,estimate:value})=>(!maxHours || (item.arrival_hours !== null && item.arrival_hours <= maxHours)) &&
+    (!pricedOnly || !value.partial));
+  if (sortBy === 'price') shown.sort((a,b)=>(a.estimate.total ?? Infinity) - (b.estimate.total ?? Infinity));
+  if (sortBy === 'flight') shown.sort((a,b)=>(a.plan.arrival_hours ?? Infinity) - (b.plan.arrival_hours ?? Infinity));
+  const matches = shown.map(item=>item.plan);
+  const selected = allMatches.find(plan => plan.id === selectedId);
   const plan = selected && resolveReadyPlanTripCard(selected,cards,nights,month,today);
   const activeStep = step > 1 && !plan ? 1 : step;
   const choice = plan && {plan,nights,month,budget,days,depart_time:departTime || undefined,...(startDate ? {start_date:startDate} : {})};
@@ -280,7 +289,7 @@ export function ReadyPlansWorkspace({initialMonth = 12, initialBudget = 5000, ca
         </button>
       </li>)}</ol>
     </nav>
-    {activeStep === 0 && <form className="panel ready-filters" onSubmit={event => {event.preventDefault();if(matches.length)go(1);}}>
+    {activeStep === 0 && <form className="panel ready-filters" onSubmit={event => {event.preventDefault();if(allMatches.length)go(1);}}>
       <h2>اختر رحلتك</h2>
       <fieldset><legend>نوع الرحلة</legend><div className="ready-type-choices">
         <button type="button" className="secondary" aria-pressed={type === 'all'} onClick={() => setType('all')}>كل الأنواع</button>
@@ -304,13 +313,29 @@ export function ReadyPlansWorkspace({initialMonth = 12, initialBudget = 5000, ca
         </label>
       </div>
       <div className="ready-flow-actions">
-        <p role="status">عدد الخطط المطابقة: <strong>{cardNumber(matches.length)}</strong></p>
-        <button type="submit" className="ready-primary" disabled={!matches.length}>اعرض المسارات</button>
+        <p role="status">عدد الخطط المطابقة: <strong>{cardNumber(allMatches.length)}</strong></p>
+        <button type="submit" className="ready-primary" disabled={!allMatches.length}>اعرض المسارات</button>
       </div>
     </form>}
     {activeStep === 1 && <section className="ready-route-results" aria-label="المسارات المطابقة">
-      <div className="ready-section-head"><h2>اختر المسار</h2><p role="status">عدد الخطط المطابقة: <strong>{cardNumber(matches.length)}</strong></p></div>
-      {matches.some(plan=>estimateReadyPlan(plan).partial)&&<p className="notice warning">بعض المسارات فيها بنود تحتاج تسعير. راجع تفاصيلها قبل اعتماد الميزانية.</p>}
+      <div className="ready-section-head"><h2>اختر المسار</h2><p role="status">المعروض: <strong>{cardNumber(matches.length)}</strong> من {cardNumber(allMatches.length)}</p></div>
+      <div className="ready-sort-bar">
+        <label>رتّب حسب
+          <select value={sortBy} onChange={event=>setSortBy(event.target.value as typeof sortBy)}>
+            <option value="best">الأنسب للشهر</option><option value="price">الأرخص</option><option value="flight">الأقصر طيران</option>
+          </select>
+        </label>
+        <label>مدة الطيران
+          <select value={maxHours} onChange={event=>setMaxHours(Number(event.target.value))}>
+            <option value={0}>أي مدة</option><option value={4}>٤ ساعات وأقل</option><option value={6}>٦ ساعات وأقل</option>
+            <option value={9}>٩ ساعات وأقل</option><option value={12}>١٢ ساعة وأقل</option>
+          </select>
+        </label>
+        <label className="ready-sort-check"><input type="checkbox" checked={pricedOnly} onChange={event=>setPricedOnly(event.target.checked)}/> بس المسعّرة كاملة</label>
+      </div>
+      {priced.some(item=>item.estimate.lines.some(line=>line.price.source.startsWith('تقديري حسب المنطقة'))) &&
+        <p className="ready-muted">البنود اللي ما لها سعر محفوظ حطينا لها تقدير عام حسب الدولة ومكتوب عليها «تقديري»، تأكد منها قبل الحجز.</p>}
+      {matches.length === 0 && allMatches.length > 0 && <p className="notice">ما فيه مسار بهالفلتر. وسّع مدة الطيران أو شيل «بس المسعّرة».</p>}
       <div className="ready-route-grid">
         {matches.map(plan => <RouteCard key={plan.id} plan={plan} month={month} budget={budget} onChoose={() => choose(plan)}/>)}
       </div>

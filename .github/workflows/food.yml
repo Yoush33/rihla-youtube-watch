@@ -1,7 +1,5 @@
 name: مدن ومطاعم حلال عبر Gemini
 on:
-  schedule:
-    - cron: "13 1 * * *"   # كل يوم 4:13 الفجر بتوقيت الرياض، يكمل من وين وقف
   workflow_dispatch:
     inputs:
       calls:

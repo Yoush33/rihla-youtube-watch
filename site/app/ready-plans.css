@@ -597,3 +597,8 @@
     width: 100%;
   }
 }
+
+.ready-sort-bar { display: flex; flex-wrap: wrap; align-items: end; gap: 12px 18px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 16px; background: #fff; margin-bottom: 10px; }
+.ready-sort-bar label { display: grid; gap: 4px; font-size: .9rem; }
+.ready-sort-bar select { min-height: 42px; }
+.ready-sort-check { display: flex !important; align-items: center; gap: 6px; min-height: 42px; }
