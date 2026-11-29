@@ -121,7 +121,8 @@ function DestinationOption({option, settings, links, canSave, updateLinks, openC
     ...profile.cautions,
   ].filter((value): value is string => typeof value === 'string');
 
-  return <article className="bored-option">
+  const types = option.profile.types; const tone = types.includes('sea') ? 'sea' : types.includes('nature') ? 'nature' : types.includes('relax') ? 'relax' : 'city';
+  return <article className="bored-option" data-tone={tone}>
     <PlaceImage kind="city" place={trip.id} className="bored-image"
       label={<div className="bored-image-text"><h3>{trip.city}{option.country ? '، ' + option.country : ''}</h3><p>{[trip.neighborhood,option.country].filter(Boolean).join(' · ')}</p></div>}
       overlay={<span className="bored-season" data-best={option.season === 2}>{option.season === 2 ? 'أفضل شهر لها' : 'مناسب · مو أفضل شهر'}</span>}/>
@@ -238,11 +239,24 @@ export function BoredWorkspace({cards = initialTripCards, saved, canSave, save, 
     openCard(option.group.id,option.trip.id,{days:settings.days,budget:settings.budget,mode:option.useMiles?'miles':'cash'});
   }
 
+  const heroTrip = settings.types.length ? candidates[0] : undefined;
   return <section className="bored-workspace" aria-labelledby="bored-title">
-    <div className="bored-hero">
+    {heroTrip ? <div className="bored-hero has-photo">
+      <PlaceImage kind="city" place={heroTrip.trip.id} fallbackName={heroTrip.trip.city}/>
+      <svg className="bored-flight" viewBox="0 0 1200 380" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M1160 70 C 960 20, 820 140, 640 90 S 300 10, 60 110" fill="none" stroke="#F3D3AE" strokeWidth="2.5" strokeDasharray="2 12" strokeLinecap="round"/>
+        <circle cx="1160" cy="70" r="6" fill="#fff"/>
+        <path d="M48 112 l22 -9 7 -11 5 2 -4 10 13 -2 -12 6 3 11 -5 1 -8 -10 -22 6z" fill="#F3D3AE"/>
+      </svg>
+      <div className="bored-hero-text">
+        <span className="bored-season-chip">{months[settings.month - 1]} · موسم {heroTrip.trip.city} الحين</span>
+        <h1 id="bored-title">طفشان؟ وين تروح</h1>
+        <p>نرتب لك الوجهات من الرياض بالتكلفة الكاملة، ووش تسوي هناك، وكم يبقى من ميزانيتك.</p>
+      </div>
+    </div> : <div className="bored-hero">
       <h1 id="bored-title">طفشان؟ وين تروح</h1>
       <p>قارن وجهات من الرياض، واعرف التكلفة ووش باقي تتأكد منه قبل الحجز.</p>
-    </div>
+    </div>}
     <div className="bored-filter-box">
       <button type="button" className="bored-filter-toggle" aria-expanded={filtersExpanded} aria-controls={filtersId}
         onClick={() => setFiltersExpanded(value => !value)}>
@@ -295,7 +309,14 @@ export function BoredWorkspace({cards = initialTripCards, saved, canSave, save, 
       {candidates.length > 0 && <span role="status">{cardNumber(candidates.length)} من {cardNumber(candidates.length + excluded.length)} وجهة</span>}
     </div>
     {!settings.types.length ? <p className="notice" role="status">اختر نوع سفرة واحد على الأقل.</p> :
-      candidates.length === 0 ? <p className="notice" role="status">ما فيه وجهة تطابق اختياراتك في هذا الشهر. جرّب شهر أو نوع سفرة ثاني.</p> :
+      candidates.length === 0 ? <div className="empty-art" role="status">
+        <svg width="120" height="104" viewBox="0 0 120 104" aria-hidden="true">
+          <rect x="22" y="34" width="60" height="52" rx="10" fill="#F3D3AE"/><rect x="40" y="22" width="24" height="14" rx="5" fill="none" stroke="#A9531A" strokeWidth="4"/>
+          <path d="M36 34v52M68 34v52" stroke="#A9531A" strokeWidth="4"/><circle cx="88" cy="70" r="20" fill="#fff" stroke="#0F5C5A" strokeWidth="4"/>
+          <path d="M88 56l5 14-5 14-5-14z" fill="#0F5C5A"/>
+        </svg>
+        <div><h3>ما لقينا وجهة تناسب هالشهر</h3><p>جرّب شهر ثاني أو أضف نوع سفرة، أو ارفع الميزانية شوي.</p></div>
+      </div> :
       <div id={resultsId} className="bored-results">
         {candidates.slice(0, showAll ? undefined : 3).map(option => {
           const {trip} = option;

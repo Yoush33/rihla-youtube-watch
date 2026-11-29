@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import "./rihla-visual.css";
+import "@fontsource/reem-kufi/arabic-700.css";
+import "./alive.css";
 
 export const metadata: Metadata = {
   title: "رِحلة — مستشارك الشخصي للسفر",
