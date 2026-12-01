@@ -4,7 +4,7 @@
     "name_ar": "الإمارات",
     "name_en": "United Arab Emirates",
     "region_rihla": "الخليج",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -35,14 +35,14 @@
       "days": null,
       "raw": "visa free",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "دبي",
@@ -178,7 +178,7 @@
     "name_ar": "البحرين",
     "name_en": "Bahrain",
     "region_rihla": "الخليج",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -209,7 +209,7 @@
       "days": null,
       "raw": "visa free",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -257,7 +257,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "المنامة",
@@ -394,7 +394,7 @@
     "name_ar": "الكويت",
     "name_en": "Kuwait",
     "region_rihla": "الخليج",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -425,14 +425,14 @@
       "days": null,
       "raw": "visa free",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "الكويت",
@@ -568,7 +568,7 @@
     "name_ar": "قطر",
     "name_en": "Qatar",
     "region_rihla": "الخليج",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -599,14 +599,14 @@
       "days": null,
       "raw": "visa free",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "الدوحة",
@@ -742,7 +742,7 @@
     "name_ar": "عمان",
     "name_en": "Oman",
     "region_rihla": "الخليج",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -773,14 +773,14 @@
       "days": null,
       "raw": "visa free",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "صلالة",
@@ -922,7 +922,7 @@
     "name_ar": "الأردن",
     "name_en": "Jordan",
     "region_rihla": "الشام",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -953,14 +953,14 @@
       "days": 90,
       "raw": "90",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "عمّان",
@@ -1100,7 +1100,7 @@
     "name_ar": "مصر",
     "name_en": "Egypt",
     "region_rihla": "شمال أفريقيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -1131,7 +1131,7 @@
       "days": 180,
       "raw": "180",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -1239,7 +1239,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "القاهرة",
@@ -1376,7 +1376,7 @@
     "name_ar": "المغرب",
     "name_en": "Morocco",
     "region_rihla": "شمال أفريقيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -1408,7 +1408,7 @@
       "days": 90,
       "raw": "90",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -1504,7 +1504,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "مراكش",
@@ -1643,7 +1643,7 @@
     "name_ar": "تونس",
     "name_en": "Tunisia",
     "region_rihla": "شمال أفريقيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -1674,7 +1674,7 @@
       "days": 90,
       "raw": "90",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -1746,7 +1746,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "تونس",
@@ -1886,7 +1886,7 @@
     "name_ar": "تركيا",
     "name_en": "Türkiye",
     "region_rihla": "تركيا والقوقاز",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -1917,7 +1917,7 @@
       "days": 90,
       "raw": "90",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -2037,7 +2037,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "إسطنبول",
@@ -2183,7 +2183,7 @@
     "name_ar": "أذربيجان",
     "name_en": "Azerbaijan",
     "region_rihla": "تركيا والقوقاز",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -2215,14 +2215,14 @@
       "days": null,
       "raw": "visa on arrival",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "باكو",
@@ -2360,7 +2360,7 @@
     "name_ar": "جورجيا",
     "name_en": "Georgia",
     "region_rihla": "تركيا والقوقاز",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -2391,7 +2391,7 @@
       "days": 360,
       "raw": "360",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -2543,7 +2543,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "تبليسي",
@@ -2696,7 +2696,7 @@
     "name_ar": "أرمينيا",
     "name_en": "Armenia",
     "region_rihla": "تركيا والقوقاز",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -2727,7 +2727,7 @@
       "days": null,
       "raw": "e-visa",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -2847,7 +2847,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "يريفان",
@@ -2984,7 +2984,7 @@
     "name_ar": "أوزباكستان",
     "name_en": "Uzbekistan",
     "region_rihla": "آسيا الوسطى",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -3016,14 +3016,14 @@
       "days": 90,
       "raw": "90",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "سمرقند",
@@ -3159,7 +3159,7 @@
     "name_ar": "كازاخستان",
     "name_en": "Kazakhstan",
     "region_rihla": "آسيا الوسطى",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -3191,7 +3191,7 @@
       "days": 30,
       "raw": "30",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -3303,7 +3303,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "ألماتي",
@@ -3440,7 +3440,7 @@
     "name_ar": "قيرغيزستان",
     "name_en": "Kyrgyzstan",
     "region_rihla": "آسيا الوسطى",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -3472,14 +3472,14 @@
       "days": 60,
       "raw": "60",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "بيشكيك",
@@ -3616,7 +3616,7 @@
     "name_ar": "المملكة المتحدة",
     "name_en": "United Kingdom",
     "region_rihla": "غرب أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -3647,7 +3647,7 @@
       "days": null,
       "raw": "eta",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -3763,7 +3763,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "لندن",
@@ -3900,7 +3900,7 @@
     "name_ar": "أيرلندا",
     "name_en": "Ireland",
     "region_rihla": "غرب أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -3932,7 +3932,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -4028,7 +4028,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "دبلن",
@@ -4164,7 +4164,7 @@
     "name_ar": "فرنسا",
     "name_en": "France",
     "region_rihla": "غرب أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -4195,7 +4195,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -4291,7 +4291,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "باريس",
@@ -4429,7 +4429,7 @@
     "name_ar": "بلجيكا",
     "name_en": "Belgium",
     "region_rihla": "غرب أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -4462,7 +4462,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -4582,7 +4582,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "بروكسل",
@@ -4719,7 +4719,7 @@
     "name_ar": "هولندا",
     "name_en": "Netherlands",
     "region_rihla": "غرب أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -4750,7 +4750,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -4846,7 +4846,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "أمستردام",
@@ -4982,7 +4982,7 @@
     "name_ar": "ألمانيا",
     "name_en": "Germany",
     "region_rihla": "وسط أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -5013,7 +5013,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -5173,7 +5173,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "ميونخ",
@@ -5310,7 +5310,7 @@
     "name_ar": "سويسرا",
     "name_en": "Switzerland",
     "region_rihla": "وسط أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -5344,7 +5344,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -5616,7 +5616,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "إنترلاكن",
@@ -5751,7 +5751,7 @@
     "name_ar": "النمسا",
     "name_en": "Austria",
     "region_rihla": "وسط أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -5782,7 +5782,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -5950,7 +5950,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "زيلامسي",
@@ -6087,7 +6087,7 @@
     "name_ar": "التشيك",
     "name_en": "Czechia",
     "region_rihla": "وسط أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -6119,7 +6119,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -6231,7 +6231,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "براغ",
@@ -6368,7 +6368,7 @@
     "name_ar": "المجر",
     "name_en": "Hungary",
     "region_rihla": "وسط أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -6399,7 +6399,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -6511,7 +6511,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "بودابست",
@@ -6648,7 +6648,7 @@
     "name_ar": "بولندا",
     "name_en": "Poland",
     "region_rihla": "وسط أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -6679,7 +6679,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -6799,7 +6799,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "كراكوف",
@@ -6936,7 +6936,7 @@
     "name_ar": "سلوفينيا",
     "name_en": "Slovenia",
     "region_rihla": "البلقان",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -6967,7 +6967,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -7143,7 +7143,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "بليد",
@@ -7280,7 +7280,7 @@
     "name_ar": "كرواتيا",
     "name_en": "Croatia",
     "region_rihla": "البلقان",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -7311,7 +7311,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -7431,7 +7431,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "دوبروفنيك",
@@ -7569,7 +7569,7 @@
     "name_ar": "البوسنة والهرسك",
     "name_en": "Bosnia and Herzegovina",
     "region_rihla": "البلقان",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -7602,7 +7602,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": "https://www.fipa.gov.ba/informacije/raditi_zivjeti_bih/vize/?id=98"
     },
@@ -7730,7 +7730,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "سراييفو",
@@ -7875,7 +7875,7 @@
     "name_ar": "الجبل الاسود",
     "name_en": "Montenegro",
     "region_rihla": "البلقان",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -7906,7 +7906,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -8074,7 +8074,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "كوتور",
@@ -8227,7 +8227,7 @@
     "name_ar": "ألبانيا",
     "name_en": "Albania",
     "region_rihla": "البلقان",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -8258,7 +8258,7 @@
       "days": 90,
       "raw": "90",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -8378,7 +8378,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "تيرانا",
@@ -8518,7 +8518,7 @@
     "name_ar": "شمال مقدونيا",
     "name_en": "North Macedonia",
     "region_rihla": "البلقان",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -8549,7 +8549,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -8653,7 +8653,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "أوهريد",
@@ -8791,7 +8791,7 @@
     "name_ar": "صيربيا",
     "name_en": "Serbia",
     "region_rihla": "البلقان",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -8822,7 +8822,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -8918,7 +8918,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "بلغراد",
@@ -9056,7 +9056,7 @@
     "name_ar": "بلغاريا",
     "name_en": "Bulgaria",
     "region_rihla": "البلقان",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -9087,7 +9087,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -9211,7 +9211,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "صوفيا",
@@ -9348,7 +9348,7 @@
     "name_ar": "رومانيا",
     "name_en": "Romania",
     "region_rihla": "البلقان",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -9379,7 +9379,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -9523,7 +9523,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "براشوف",
@@ -9660,7 +9660,7 @@
     "name_ar": "اليونان",
     "name_en": "Greece",
     "region_rihla": "جنوب أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -9691,7 +9691,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -9819,7 +9819,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "أثينا",
@@ -9960,7 +9960,7 @@
     "name_ar": "قبرص",
     "name_en": "Cyprus",
     "region_rihla": "جنوب أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -9992,7 +9992,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -10136,7 +10136,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "لارنكا",
@@ -10278,7 +10278,7 @@
     "name_ar": "إيطاليا",
     "name_en": "Italy",
     "region_rihla": "جنوب أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -10309,7 +10309,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -10429,7 +10429,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "روما",
@@ -10570,7 +10570,7 @@
     "name_ar": "مالطا",
     "name_en": "Malta",
     "region_rihla": "جنوب أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -10602,7 +10602,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -10722,7 +10722,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "فاليتا",
@@ -10864,7 +10864,7 @@
     "name_ar": "إسبانيا",
     "name_en": "Spain",
     "region_rihla": "جنوب أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -10895,7 +10895,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -11159,7 +11159,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "غرناطة",
@@ -11299,7 +11299,7 @@
     "name_ar": "البرتغال",
     "name_en": "Portugal",
     "region_rihla": "جنوب أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -11330,7 +11330,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -11474,7 +11474,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "لشبونة",
@@ -11616,7 +11616,7 @@
     "name_ar": "النرويج",
     "name_en": "Norway",
     "region_rihla": "شمال أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -11649,7 +11649,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -11761,7 +11761,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "بيرغن",
@@ -11892,7 +11892,7 @@
     "name_ar": "السويد",
     "name_en": "Sweden",
     "region_rihla": "شمال أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -11923,7 +11923,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -12059,7 +12059,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "ستوكهولم",
@@ -12194,7 +12194,7 @@
     "name_ar": "الدنمارك",
     "name_en": "Denmark",
     "region_rihla": "شمال أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -12225,7 +12225,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -12345,7 +12345,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "كوبنهاغن",
@@ -12481,7 +12481,7 @@
     "name_ar": "فنلندا",
     "name_en": "Finland",
     "region_rihla": "شمال أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -12513,7 +12513,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -12641,7 +12641,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "روفانيمي",
@@ -12773,7 +12773,7 @@
     "name_ar": "آيسلندا",
     "name_en": "Iceland",
     "region_rihla": "شمال أوروبا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -12804,7 +12804,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -12940,7 +12940,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "ريكيافيك",
@@ -13071,7 +13071,7 @@
     "name_ar": "ماليزيا",
     "name_en": "Malaysia",
     "region_rihla": "جنوب شرق آسيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -13103,14 +13103,14 @@
       "days": 90,
       "raw": "90",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "لنكاوي",
@@ -13244,7 +13244,7 @@
     "name_ar": "تايلند",
     "name_en": "Thailand",
     "region_rihla": "جنوب شرق آسيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -13275,14 +13275,14 @@
       "days": 60,
       "raw": "60",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "كرابي",
@@ -13414,7 +13414,7 @@
     "name_ar": "إندونيسيا",
     "name_en": "Indonesia",
     "region_rihla": "جنوب شرق آسيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -13445,7 +13445,7 @@
       "days": null,
       "raw": "visa on arrival",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -13517,7 +13517,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "بالي",
@@ -13654,7 +13654,7 @@
     "name_ar": "سنغافورة",
     "name_en": "Singapore",
     "region_rihla": "جنوب شرق آسيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -13688,7 +13688,7 @@
       "days": null,
       "raw": "visa free",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -13784,7 +13784,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "سنغافورة",
@@ -13914,7 +13914,7 @@
     "name_ar": "فيتنام",
     "name_en": "Vietnam",
     "region_rihla": "جنوب شرق آسيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -13945,7 +13945,7 @@
       "days": null,
       "raw": "e-visa",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -13985,7 +13985,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "دا نانغ",
@@ -14121,7 +14121,7 @@
     "name_ar": "الفلبين",
     "name_en": "Philippines",
     "region_rihla": "جنوب شرق آسيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -14153,7 +14153,7 @@
       "days": 30,
       "raw": "30",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -14305,7 +14305,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "بالاوان",
@@ -14443,7 +14443,7 @@
     "name_ar": "سريلانكا",
     "name_en": "Sri Lanka",
     "region_rihla": "جنوب آسيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -14475,14 +14475,14 @@
       "days": null,
       "raw": "visa on arrival",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "إيلا",
@@ -14619,7 +14619,7 @@
     "name_ar": "المالديف",
     "name_en": "Maldives",
     "region_rihla": "جنوب آسيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -14650,14 +14650,14 @@
       "days": null,
       "raw": "visa on arrival",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "ماليه",
@@ -14794,7 +14794,7 @@
     "name_ar": "الهند",
     "name_en": "India",
     "region_rihla": "جنوب آسيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -14827,14 +14827,14 @@
       "days": null,
       "raw": "e-visa",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": "https://indianvisaonline.gov.in/evisa/tvoa.html"
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "فاركالا",
@@ -14991,7 +14991,7 @@
     "name_ar": "نيبال",
     "name_en": "Nepal",
     "region_rihla": "جنوب آسيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -15022,14 +15022,14 @@
       "days": null,
       "raw": "visa on arrival",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "بوخارا",
@@ -15167,7 +15167,7 @@
     "name_ar": "باكستان",
     "name_en": "Pakistan",
     "region_rihla": "جنوب آسيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -15199,14 +15199,14 @@
       "days": 90,
       "raw": "90",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "إسلام آباد",
@@ -15344,7 +15344,7 @@
     "name_ar": "اليابان",
     "name_en": "Japan",
     "region_rihla": "شرق آسيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -15375,7 +15375,7 @@
       "days": null,
       "raw": "e-visa",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -15511,7 +15511,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "طوكيو",
@@ -15647,7 +15647,7 @@
     "name_ar": "كوريا الجنوبية",
     "name_en": "South Korea",
     "region_rihla": "شرق آسيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -15678,7 +15678,7 @@
       "days": 30,
       "raw": "30",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -15826,7 +15826,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "سيول",
@@ -15960,7 +15960,7 @@
     "name_ar": "الصين",
     "name_en": "China",
     "region_rihla": "شرق آسيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -15991,7 +15991,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -16047,7 +16047,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "شنغهاي",
@@ -16184,7 +16184,7 @@
     "name_ar": "تنزانيا",
     "name_en": "Tanzania",
     "region_rihla": "أفريقيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -16216,7 +16216,7 @@
       "days": null,
       "raw": "visa on arrival",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -16328,7 +16328,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "زنجبار",
@@ -16469,7 +16469,7 @@
     "name_ar": "كينيا",
     "name_en": "Kenya",
     "region_rihla": "أفريقيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -16501,7 +16501,7 @@
       "days": null,
       "raw": "eta",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -16589,7 +16589,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "نيروبي",
@@ -16731,7 +16731,7 @@
     "name_ar": "جنوب أفريقيا",
     "name_en": "South Africa",
     "region_rihla": "أفريقيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -16774,7 +16774,7 @@
       "days": 90,
       "raw": "90",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -16882,7 +16882,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "كيب تاون",
@@ -17024,7 +17024,7 @@
     "name_ar": "موريشيوس",
     "name_en": "Mauritius",
     "region_rihla": "أفريقيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -17057,14 +17057,14 @@
       "days": 90,
       "raw": "90",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
     "public_holidays": {
       "value": [],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "موريشيوس",
@@ -17205,7 +17205,7 @@
     "name_ar": "سيشل",
     "name_en": "Seychelles",
     "region_rihla": "أفريقيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -17238,7 +17238,7 @@
       "days": 90,
       "raw": "90",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -17350,7 +17350,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "ماهي",
@@ -17488,7 +17488,7 @@
     "name_ar": "الولايات المتحدة",
     "name_en": "United States",
     "region_rihla": "الأمريكتين",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -17519,7 +17519,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -17663,7 +17663,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "نيويورك",
@@ -17800,7 +17800,7 @@
     "name_ar": "كندا",
     "name_en": "Canada",
     "region_rihla": "الأمريكتين",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -17832,7 +17832,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -18088,7 +18088,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "تورنتو",
@@ -18224,7 +18224,7 @@
     "name_ar": "المسكيك",
     "name_en": "Mexico",
     "region_rihla": "الأمريكتين",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -18255,7 +18255,7 @@
       "days": null,
       "raw": "visa required",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -18335,7 +18335,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "كانكون",
@@ -18476,7 +18476,7 @@
     "name_ar": "أستراليا",
     "name_en": "Australia",
     "region_rihla": "أوقيانوسيا",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "static": {
       "capital": {
         "value": [
@@ -18507,7 +18507,7 @@
       "days": null,
       "raw": "e-visa",
       "source": "passport-index-dataset (ilyankou)",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
       "official": null
     },
@@ -18731,7 +18731,7 @@
         }
       ],
       "source": "Nager.Date",
-      "checked": "2026-11-25"
+      "checked": "2026-12-01"
     },
     "weather": {
       "city": "سيدني",

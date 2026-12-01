@@ -3,7 +3,7 @@
   "name_ar": "الهند",
   "name_en": "India",
   "region_rihla": "جنوب آسيا",
-  "updated": "2026-11-25",
+  "updated": "2026-12-01",
   "static": {
     "capital": {
       "value": [
@@ -36,14 +36,14 @@
     "days": null,
     "raw": "e-visa",
     "source": "passport-index-dataset (ilyankou)",
-    "checked": "2026-11-25",
+    "checked": "2026-12-01",
     "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
     "official": "https://indianvisaonline.gov.in/evisa/tvoa.html"
   },
   "public_holidays": {
     "value": [],
     "source": "Nager.Date",
-    "checked": "2026-11-25"
+    "checked": "2026-12-01"
   },
   "weather": {
     "city": "فاركالا",

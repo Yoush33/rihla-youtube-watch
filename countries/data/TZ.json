@@ -3,7 +3,7 @@
   "name_ar": "تنزانيا",
   "name_en": "Tanzania",
   "region_rihla": "أفريقيا",
-  "updated": "2026-11-25",
+  "updated": "2026-12-01",
   "static": {
     "capital": {
       "value": [
@@ -35,7 +35,7 @@
     "days": null,
     "raw": "visa on arrival",
     "source": "passport-index-dataset (ilyankou)",
-    "checked": "2026-11-25",
+    "checked": "2026-12-01",
     "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
     "official": null
   },
@@ -147,7 +147,7 @@
       }
     ],
     "source": "Nager.Date",
-    "checked": "2026-11-25"
+    "checked": "2026-12-01"
   },
   "weather": {
     "city": "زنجبار",
