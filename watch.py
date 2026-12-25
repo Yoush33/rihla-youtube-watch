@@ -219,18 +219,24 @@ def main():
     channels = load(HERE / "channels.json", {}).get("channels", [])
     dests = load(HERE / "destinations.json", {})
     store = load(OUT, {"updated": None, "videos": {}})
+    initial_count = len(store["videos"])
     added, failed = 0, []
+    rss_attempted = rss_ok = 0
+    search_ok = False
     for ch in channels:
         cid = ch.get("id", "")
         if not cid.startswith("UC") or "x" * 6 in cid:
             continue
+        rss_attempted += 1
         try:
             req = urllib.request.Request(FEED.format(cid), headers={"User-Agent": "rihla-watch/1.0"})
             xml_text = urllib.request.urlopen(req, timeout=30).read().decode("utf-8")
+            entries = list(parse_feed(xml_text, ch.get("name", cid)))
+            rss_ok += 1
         except Exception as e:  # قناة وحدة ما توقف الباقي
             failed.append(f"{ch.get('name')}: {e}")
             continue
-        for v in parse_feed(xml_text, ch.get("name", cid)):
+        for v in entries:
             hits = match(v, dests)
             if not hits or v["video_id"] in store["videos"]:
                 continue
@@ -243,6 +249,7 @@ def main():
     if os.environ.get("YOUTUBE_API_KEY"):
         try:
             n = search_destinations(dests, store)
+            search_ok = True
             print(f"من البحث: {n}")
             added += n
         except Exception as e:
@@ -253,18 +260,29 @@ def main():
             print("المدة فشلت:", e)
     else:
         print("ما فيه YOUTUBE_API_KEY، تخطيت البحث")
+    added = len(store["videos"]) - initial_count
     if os.environ.get("GITHUB_TOKEN"):
-        print(f"تُرجم ولُخّص: {translate_new(store)}")
-    if os.environ.get("ARGOS", "1") == "1":
-        print(f"تُرجم محليًا: {translate_offline(store)}")
+        try:
+            print(f"تُرجم ولُخّص: {translate_new(store)}")
+        except Exception as e:
+            print("تحذير: الترجمة فشلت، سيستمر الحفظ:", e)
+    if os.environ.get("ARGOS", "0") == "1":
+        try:
+            print(f"تُرجم محليًا: {translate_offline(store)}")
+        except Exception as e:
+            print("تحذير: الترجمة المحلية فشلت، سيستمر الحفظ:", e)
     store["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(store, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"جديد: {added} · المجموع: {len(store['videos'])} · فشل: {len(failed)}")
     for f in failed:
         print("  -", f)
-    if channels and failed and len(failed) == len([c for c in channels if c.get('id','').startswith('UC')]):
+    # فشل RSS وحده لا يلغي نتائج البحث أو أي مقاطع اكتُشفت.
+    if not rss_ok and not search_ok and not added and (rss_attempted or os.environ.get("YOUTUBE_API_KEY")):
+        print("فشل كل مصادر اكتشاف المقاطع ولم يُضف أي مقطع.")
         sys.exit(1)
+    if failed:
+        print("تحذير: بعض القنوات تعذرت؛ ستُحفظ النتائج المتاحة.")
 
 
 if __name__ == "__main__":
