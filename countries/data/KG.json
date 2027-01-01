@@ -3,7 +3,7 @@
   "name_ar": "قيرغيزستان",
   "name_en": "Kyrgyzstan",
   "region_rihla": "آسيا الوسطى",
-  "updated": "2026-12-01",
+  "updated": "2027-01-01",
   "static": {
     "capital": {
       "value": [
@@ -35,14 +35,14 @@
     "days": 60,
     "raw": "60",
     "source": "passport-index-dataset (ilyankou)",
-    "checked": "2026-12-01",
+    "checked": "2027-01-01",
     "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
     "official": null
   },
   "public_holidays": {
     "value": [],
     "source": "Nager.Date",
-    "checked": "2026-12-01"
+    "checked": "2027-01-01"
   },
   "weather": {
     "city": "بيشكيك",
@@ -52,8 +52,8 @@
       {
         "month": 1,
         "name": "يناير",
-        "tmax": 2.4,
-        "tmin": -5.8,
+        "tmax": 3.0,
+        "tmin": -5.2,
         "rain_days": 6.2,
         "rain_mm": 28,
         "fit": "غير مناسب"
@@ -61,8 +61,8 @@
       {
         "month": 2,
         "name": "فبراير",
-        "tmax": 4.9,
-        "tmin": -4.4,
+        "tmax": 5.5,
+        "tmin": -3.8,
         "rain_days": 8.6,
         "rain_mm": 40,
         "fit": "غير مناسب"
@@ -70,8 +70,8 @@
       {
         "month": 3,
         "name": "مارس",
-        "tmax": 11.5,
-        "tmin": 1.1,
+        "tmax": 12.0,
+        "tmin": 1.6,
         "rain_days": 13.0,
         "rain_mm": 100,
         "fit": "غير مناسب"
@@ -79,8 +79,8 @@
       {
         "month": 4,
         "name": "أبريل",
-        "tmax": 18.8,
-        "tmin": 7.5,
+        "tmax": 19.4,
+        "tmin": 8.1,
         "rain_days": 9.6,
         "rain_mm": 79,
         "fit": "ممتاز"
@@ -88,8 +88,8 @@
       {
         "month": 5,
         "name": "مايو",
-        "tmax": 23.5,
-        "tmin": 12.0,
+        "tmax": 24.1,
+        "tmin": 12.6,
         "rain_days": 11.2,
         "rain_mm": 76,
         "fit": "ممتاز"
@@ -97,8 +97,8 @@
       {
         "month": 6,
         "name": "يونيو",
-        "tmax": 29.6,
-        "tmin": 17.0,
+        "tmax": 30.2,
+        "tmin": 17.6,
         "rain_days": 4.6,
         "rain_mm": 21,
         "fit": "ممتاز"
@@ -106,8 +106,8 @@
       {
         "month": 7,
         "name": "يوليو",
-        "tmax": 32.2,
-        "tmin": 19.9,
+        "tmax": 32.8,
+        "tmin": 20.4,
         "rain_days": 5.2,
         "rain_mm": 19,
         "fit": "مقبول"
@@ -115,8 +115,8 @@
       {
         "month": 8,
         "name": "أغسطس",
-        "tmax": 29.7,
-        "tmin": 17.9,
+        "tmax": 30.3,
+        "tmin": 18.5,
         "rain_days": 5.0,
         "rain_mm": 26,
         "fit": "ممتاز"
@@ -124,8 +124,8 @@
       {
         "month": 9,
         "name": "سبتمبر",
-        "tmax": 24.3,
-        "tmin": 13.0,
+        "tmax": 24.9,
+        "tmin": 13.6,
         "rain_days": 3.6,
         "rain_mm": 35,
         "fit": "ممتاز"
@@ -133,8 +133,8 @@
       {
         "month": 10,
         "name": "أكتوبر",
-        "tmax": 16.0,
-        "tmin": 6.3,
+        "tmax": 16.6,
+        "tmin": 6.9,
         "rain_days": 9.2,
         "rain_mm": 70,
         "fit": "مقبول"
@@ -142,8 +142,8 @@
       {
         "month": 11,
         "name": "نوفمبر",
-        "tmax": 9.8,
-        "tmin": 0.6,
+        "tmax": 10.4,
+        "tmin": 1.1,
         "rain_days": 8.6,
         "rain_mm": 69,
         "fit": "غير مناسب"
@@ -151,8 +151,8 @@
       {
         "month": 12,
         "name": "ديسمبر",
-        "tmax": 3.7,
-        "tmin": -4.2,
+        "tmax": 4.3,
+        "tmin": -3.6,
         "rain_days": 8.0,
         "rain_mm": 41,
         "fit": "غير مناسب"

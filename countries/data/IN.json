@@ -3,7 +3,7 @@
   "name_ar": "الهند",
   "name_en": "India",
   "region_rihla": "جنوب آسيا",
-  "updated": "2026-12-01",
+  "updated": "2027-01-01",
   "static": {
     "capital": {
       "value": [
@@ -36,14 +36,14 @@
     "days": null,
     "raw": "e-visa",
     "source": "passport-index-dataset (ilyankou)",
-    "checked": "2026-12-01",
+    "checked": "2027-01-01",
     "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
     "official": "https://indianvisaonline.gov.in/evisa/tvoa.html"
   },
   "public_holidays": {
     "value": [],
     "source": "Nager.Date",
-    "checked": "2026-12-01"
+    "checked": "2027-01-01"
   },
   "weather": {
     "city": "فاركالا",
@@ -53,17 +53,17 @@
       {
         "month": 1,
         "name": "يناير",
-        "tmax": 31.1,
-        "tmin": 23.7,
+        "tmax": 30.9,
+        "tmin": 23.5,
         "rain_days": 9.2,
         "rain_mm": 73,
-        "fit": "مقبول"
+        "fit": "ممتاز"
       },
       {
         "month": 2,
         "name": "فبراير",
-        "tmax": 32.3,
-        "tmin": 23.8,
+        "tmax": 32.2,
+        "tmin": 23.7,
         "rain_days": 4.2,
         "rain_mm": 16,
         "fit": "مقبول"
@@ -71,8 +71,8 @@
       {
         "month": 3,
         "name": "مارس",
-        "tmax": 32.2,
-        "tmin": 24.4,
+        "tmax": 32.0,
+        "tmin": 24.3,
         "rain_days": 15.4,
         "rain_mm": 64,
         "fit": "مقبول"
@@ -80,8 +80,8 @@
       {
         "month": 4,
         "name": "أبريل",
-        "tmax": 31.3,
-        "tmin": 24.8,
+        "tmax": 31.1,
+        "tmin": 24.6,
         "rain_days": 25.6,
         "rain_mm": 186,
         "fit": "مقبول"
@@ -89,8 +89,8 @@
       {
         "month": 5,
         "name": "مايو",
-        "tmax": 29.7,
-        "tmin": 25.0,
+        "tmax": 29.6,
+        "tmin": 24.8,
         "rain_days": 26.8,
         "rain_mm": 524,
         "fit": "غير مناسب"
@@ -98,8 +98,8 @@
       {
         "month": 6,
         "name": "يونيو",
-        "tmax": 28.4,
-        "tmin": 24.3,
+        "tmax": 28.3,
+        "tmin": 24.2,
         "rain_days": 27.8,
         "rain_mm": 295,
         "fit": "غير مناسب"
@@ -107,8 +107,8 @@
       {
         "month": 7,
         "name": "يوليو",
-        "tmax": 27.9,
-        "tmin": 24.1,
+        "tmax": 27.8,
+        "tmin": 23.9,
         "rain_days": 27.6,
         "rain_mm": 303,
         "fit": "غير مناسب"
@@ -116,8 +116,8 @@
       {
         "month": 8,
         "name": "أغسطس",
-        "tmax": 28.1,
-        "tmin": 23.9,
+        "tmax": 27.9,
+        "tmin": 23.8,
         "rain_days": 23.8,
         "rain_mm": 243,
         "fit": "غير مناسب"
@@ -125,8 +125,8 @@
       {
         "month": 9,
         "name": "سبتمبر",
-        "tmax": 28.0,
-        "tmin": 24.0,
+        "tmax": 27.9,
+        "tmin": 23.8,
         "rain_days": 24.0,
         "rain_mm": 245,
         "fit": "غير مناسب"
@@ -134,8 +134,8 @@
       {
         "month": 10,
         "name": "أكتوبر",
-        "tmax": 28.4,
-        "tmin": 23.8,
+        "tmax": 28.2,
+        "tmin": 23.6,
         "rain_days": 26.8,
         "rain_mm": 378,
         "fit": "غير مناسب"
@@ -143,8 +143,8 @@
       {
         "month": 11,
         "name": "نوفمبر",
-        "tmax": 28.8,
-        "tmin": 23.6,
+        "tmax": 28.7,
+        "tmin": 23.4,
         "rain_days": 23.2,
         "rain_mm": 281,
         "fit": "غير مناسب"
@@ -152,8 +152,8 @@
       {
         "month": 12,
         "name": "ديسمبر",
-        "tmax": 30.1,
-        "tmin": 23.8,
+        "tmax": 30.0,
+        "tmin": 23.6,
         "rain_days": 10.2,
         "rain_mm": 105,
         "fit": "ممتاز"
@@ -163,10 +163,10 @@
     "note": "مدينة وحدة تمثّل الدولة. «ممتاز/مقبول» تقدير عام حسب الحرارة العظمى وكمية المطر. المطر في المناطق الاستوائية غالبًا زخات قصيرة."
   },
   "best_months": [
+    "يناير",
     "ديسمبر"
   ],
   "ok_months": [
-    "يناير",
     "فبراير",
     "مارس",
     "أبريل"

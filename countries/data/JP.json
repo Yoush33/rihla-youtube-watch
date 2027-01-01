@@ -3,7 +3,7 @@
   "name_ar": "اليابان",
   "name_en": "Japan",
   "region_rihla": "شرق آسيا",
-  "updated": "2026-12-01",
+  "updated": "2027-01-01",
   "static": {
     "capital": {
       "value": [
@@ -34,7 +34,7 @@
     "days": null,
     "raw": "e-visa",
     "source": "passport-index-dataset (ilyankou)",
-    "checked": "2026-12-01",
+    "checked": "2027-01-01",
     "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
     "official": null
   },
@@ -170,7 +170,7 @@
       }
     ],
     "source": "Nager.Date",
-    "checked": "2026-12-01"
+    "checked": "2027-01-01"
   },
   "weather": {
     "city": "طوكيو",
@@ -180,8 +180,8 @@
       {
         "month": 1,
         "name": "يناير",
-        "tmax": 9.4,
-        "tmin": -0.1,
+        "tmax": 9.3,
+        "tmin": -0.3,
         "rain_days": 4.6,
         "rain_mm": 35,
         "fit": "غير مناسب"
@@ -189,8 +189,8 @@
       {
         "month": 2,
         "name": "فبراير",
-        "tmax": 10.9,
-        "tmin": 0.9,
+        "tmax": 10.8,
+        "tmin": 0.8,
         "rain_days": 6.0,
         "rain_mm": 54,
         "fit": "غير مناسب"
@@ -198,8 +198,8 @@
       {
         "month": 3,
         "name": "مارس",
-        "tmax": 15.4,
-        "tmin": 5.3,
+        "tmax": 15.2,
+        "tmin": 5.2,
         "rain_days": 12.2,
         "rain_mm": 156,
         "fit": "مقبول"
@@ -207,8 +207,8 @@
       {
         "month": 4,
         "name": "أبريل",
-        "tmax": 19.6,
-        "tmin": 10.3,
+        "tmax": 19.5,
+        "tmin": 10.2,
         "rain_days": 12.2,
         "rain_mm": 152,
         "fit": "مقبول"
@@ -216,8 +216,8 @@
       {
         "month": 5,
         "name": "مايو",
-        "tmax": 22.9,
-        "tmin": 14.4,
+        "tmax": 22.8,
+        "tmin": 14.3,
         "rain_days": 14.8,
         "rain_mm": 193,
         "fit": "غير مناسب"
@@ -225,8 +225,8 @@
       {
         "month": 6,
         "name": "يونيو",
-        "tmax": 27.0,
-        "tmin": 19.2,
+        "tmax": 26.8,
+        "tmin": 19.0,
         "rain_days": 14.4,
         "rain_mm": 189,
         "fit": "مقبول"
@@ -234,8 +234,8 @@
       {
         "month": 7,
         "name": "يوليو",
-        "tmax": 31.9,
-        "tmin": 23.9,
+        "tmax": 31.8,
+        "tmin": 23.8,
         "rain_days": 14.2,
         "rain_mm": 168,
         "fit": "مقبول"
@@ -243,8 +243,8 @@
       {
         "month": 8,
         "name": "أغسطس",
-        "tmax": 32.6,
-        "tmin": 24.9,
+        "tmax": 32.5,
+        "tmin": 24.8,
         "rain_days": 14.0,
         "rain_mm": 144,
         "fit": "مقبول"
@@ -252,8 +252,8 @@
       {
         "month": 9,
         "name": "سبتمبر",
-        "tmax": 28.8,
-        "tmin": 21.5,
+        "tmax": 28.7,
+        "tmin": 21.3,
         "rain_days": 13.8,
         "rain_mm": 202,
         "fit": "غير مناسب"
@@ -261,8 +261,8 @@
       {
         "month": 10,
         "name": "أكتوبر",
-        "tmax": 22.1,
-        "tmin": 14.3,
+        "tmax": 21.9,
+        "tmin": 14.1,
         "rain_days": 12.0,
         "rain_mm": 143,
         "fit": "مقبول"
@@ -270,8 +270,8 @@
       {
         "month": 11,
         "name": "نوفمبر",
-        "tmax": 17.4,
-        "tmin": 8.4,
+        "tmax": 17.2,
+        "tmin": 8.3,
         "rain_days": 7.2,
         "rain_mm": 79,
         "fit": "مقبول"
@@ -279,8 +279,8 @@
       {
         "month": 12,
         "name": "ديسمبر",
-        "tmax": 11.8,
-        "tmin": 2.3,
+        "tmax": 11.7,
+        "tmin": 2.2,
         "rain_days": 6.2,
         "rain_mm": 56,
         "fit": "غير مناسب"

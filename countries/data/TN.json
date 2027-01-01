@@ -3,7 +3,7 @@
   "name_ar": "تونس",
   "name_en": "Tunisia",
   "region_rihla": "شمال أفريقيا",
-  "updated": "2026-12-01",
+  "updated": "2027-01-01",
   "static": {
     "capital": {
       "value": [
@@ -34,7 +34,7 @@
     "days": 90,
     "raw": "90",
     "source": "passport-index-dataset (ilyankou)",
-    "checked": "2026-12-01",
+    "checked": "2027-01-01",
     "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
     "official": null
   },
@@ -106,7 +106,7 @@
       }
     ],
     "source": "Nager.Date",
-    "checked": "2026-12-01"
+    "checked": "2027-01-01"
   },
   "weather": {
     "city": "تونس",
@@ -116,8 +116,8 @@
       {
         "month": 1,
         "name": "يناير",
-        "tmax": 16.6,
-        "tmin": 7.7,
+        "tmax": 16.8,
+        "tmin": 7.8,
         "rain_days": 5.2,
         "rain_mm": 31,
         "fit": "مقبول"
@@ -125,17 +125,17 @@
       {
         "month": 2,
         "name": "فبراير",
-        "tmax": 17.8,
-        "tmin": 8.1,
+        "tmax": 18.0,
+        "tmin": 8.2,
         "rain_days": 6.6,
         "rain_mm": 42,
-        "fit": "مقبول"
+        "fit": "ممتاز"
       },
       {
         "month": 3,
         "name": "مارس",
-        "tmax": 19.8,
-        "tmin": 9.7,
+        "tmax": 19.9,
+        "tmin": 9.9,
         "rain_days": 6.6,
         "rain_mm": 40,
         "fit": "ممتاز"
@@ -143,8 +143,8 @@
       {
         "month": 4,
         "name": "أبريل",
-        "tmax": 22.2,
-        "tmin": 11.6,
+        "tmax": 22.4,
+        "tmin": 11.7,
         "rain_days": 6.4,
         "rain_mm": 41,
         "fit": "ممتاز"
@@ -152,8 +152,8 @@
       {
         "month": 5,
         "name": "مايو",
-        "tmax": 26.8,
-        "tmin": 15.4,
+        "tmax": 26.9,
+        "tmin": 15.5,
         "rain_days": 8.4,
         "rain_mm": 64,
         "fit": "ممتاز"
@@ -161,8 +161,8 @@
       {
         "month": 6,
         "name": "يونيو",
-        "tmax": 33.2,
-        "tmin": 20.1,
+        "tmax": 33.3,
+        "tmin": 20.3,
         "rain_days": 3.4,
         "rain_mm": 19,
         "fit": "مقبول"
@@ -170,8 +170,8 @@
       {
         "month": 7,
         "name": "يوليو",
-        "tmax": 37.0,
-        "tmin": 23.0,
+        "tmax": 37.1,
+        "tmin": 23.1,
         "rain_days": 0.2,
         "rain_mm": 1,
         "fit": "غير مناسب"
@@ -179,8 +179,8 @@
       {
         "month": 8,
         "name": "أغسطس",
-        "tmax": 35.5,
-        "tmin": 22.7,
+        "tmax": 35.6,
+        "tmin": 22.8,
         "rain_days": 1.0,
         "rain_mm": 5,
         "fit": "غير مناسب"
@@ -188,8 +188,8 @@
       {
         "month": 9,
         "name": "سبتمبر",
-        "tmax": 32.5,
-        "tmin": 21.3,
+        "tmax": 32.6,
+        "tmin": 21.5,
         "rain_days": 3.8,
         "rain_mm": 25,
         "fit": "مقبول"
@@ -197,8 +197,8 @@
       {
         "month": 10,
         "name": "أكتوبر",
-        "tmax": 27.7,
-        "tmin": 17.2,
+        "tmax": 27.9,
+        "tmin": 17.3,
         "rain_days": 7.6,
         "rain_mm": 46,
         "fit": "ممتاز"
@@ -206,8 +206,8 @@
       {
         "month": 11,
         "name": "نوفمبر",
-        "tmax": 22.0,
-        "tmin": 12.4,
+        "tmax": 22.2,
+        "tmin": 12.5,
         "rain_days": 6.6,
         "rain_mm": 25,
         "fit": "ممتاز"
@@ -215,8 +215,8 @@
       {
         "month": 12,
         "name": "ديسمبر",
-        "tmax": 18.0,
-        "tmin": 9.5,
+        "tmax": 18.1,
+        "tmin": 9.6,
         "rain_days": 7.6,
         "rain_mm": 45,
         "fit": "ممتاز"
@@ -226,6 +226,7 @@
     "note": "مدينة وحدة تمثّل الدولة. «ممتاز/مقبول» تقدير عام حسب الحرارة العظمى وكمية المطر. المطر في المناطق الاستوائية غالبًا زخات قصيرة."
   },
   "best_months": [
+    "فبراير",
     "مارس",
     "أبريل",
     "مايو",
@@ -235,7 +236,6 @@
   ],
   "ok_months": [
     "يناير",
-    "فبراير",
     "يونيو",
     "سبتمبر"
   ],

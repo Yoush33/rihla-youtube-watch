@@ -3,7 +3,7 @@
   "name_ar": "صيربيا",
   "name_en": "Serbia",
   "region_rihla": "البلقان",
-  "updated": "2026-12-01",
+  "updated": "2027-01-01",
   "static": {
     "capital": {
       "value": [
@@ -34,7 +34,7 @@
     "days": null,
     "raw": "visa required",
     "source": "passport-index-dataset (ilyankou)",
-    "checked": "2026-12-01",
+    "checked": "2027-01-01",
     "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
     "official": null
   },
@@ -130,7 +130,7 @@
       }
     ],
     "source": "Nager.Date",
-    "checked": "2026-12-01"
+    "checked": "2027-01-01"
   },
   "weather": {
     "city": "بلغراد",
@@ -140,8 +140,8 @@
       {
         "month": 1,
         "name": "يناير",
-        "tmax": 6.8,
-        "tmin": -0.2,
+        "tmax": 6.6,
+        "tmin": -0.4,
         "rain_days": 12.6,
         "rain_mm": 56,
         "fit": "غير مناسب"
@@ -149,8 +149,8 @@
       {
         "month": 2,
         "name": "فبراير",
-        "tmax": 10.1,
-        "tmin": 1.1,
+        "tmax": 9.9,
+        "tmin": 1.0,
         "rain_days": 7.6,
         "rain_mm": 34,
         "fit": "غير مناسب"
@@ -158,8 +158,8 @@
       {
         "month": 3,
         "name": "مارس",
-        "tmax": 13.4,
-        "tmin": 3.4,
+        "tmax": 13.2,
+        "tmin": 3.2,
         "rain_days": 9.4,
         "rain_mm": 53,
         "fit": "مقبول"
@@ -167,8 +167,8 @@
       {
         "month": 4,
         "name": "أبريل",
-        "tmax": 17.0,
-        "tmin": 6.9,
+        "tmax": 16.8,
+        "tmin": 6.7,
         "rain_days": 11.0,
         "rain_mm": 54,
         "fit": "مقبول"
@@ -176,8 +176,8 @@
       {
         "month": 5,
         "name": "مايو",
-        "tmax": 22.3,
-        "tmin": 12.3,
+        "tmax": 22.1,
+        "tmin": 12.1,
         "rain_days": 10.8,
         "rain_mm": 75,
         "fit": "ممتاز"
@@ -185,8 +185,8 @@
       {
         "month": 6,
         "name": "يونيو",
-        "tmax": 28.3,
-        "tmin": 17.6,
+        "tmax": 28.1,
+        "tmin": 17.4,
         "rain_days": 7.4,
         "rain_mm": 55,
         "fit": "ممتاز"
@@ -194,8 +194,8 @@
       {
         "month": 7,
         "name": "يوليو",
-        "tmax": 30.2,
-        "tmin": 19.6,
+        "tmax": 30.0,
+        "tmin": 19.4,
         "rain_days": 7.8,
         "rain_mm": 70,
         "fit": "ممتاز"
@@ -203,8 +203,8 @@
       {
         "month": 8,
         "name": "أغسطس",
-        "tmax": 29.4,
-        "tmin": 18.6,
+        "tmax": 29.2,
+        "tmin": 18.5,
         "rain_days": 6.6,
         "rain_mm": 48,
         "fit": "ممتاز"
@@ -212,8 +212,8 @@
       {
         "month": 9,
         "name": "سبتمبر",
-        "tmax": 24.6,
-        "tmin": 14.7,
+        "tmax": 24.4,
+        "tmin": 14.5,
         "rain_days": 9.2,
         "rain_mm": 63,
         "fit": "ممتاز"
@@ -221,8 +221,8 @@
       {
         "month": 10,
         "name": "أكتوبر",
-        "tmax": 18.5,
-        "tmin": 9.6,
+        "tmax": 18.3,
+        "tmin": 9.4,
         "rain_days": 6.4,
         "rain_mm": 38,
         "fit": "ممتاز"
@@ -230,8 +230,8 @@
       {
         "month": 11,
         "name": "نوفمبر",
-        "tmax": 12.0,
-        "tmin": 4.6,
+        "tmax": 11.8,
+        "tmin": 4.4,
         "rain_days": 11.6,
         "rain_mm": 83,
         "fit": "غير مناسب"
@@ -239,8 +239,8 @@
       {
         "month": 12,
         "name": "ديسمبر",
-        "tmax": 7.8,
-        "tmin": 1.6,
+        "tmax": 7.6,
+        "tmin": 1.5,
         "rain_days": 10.2,
         "rain_mm": 64,
         "fit": "غير مناسب"

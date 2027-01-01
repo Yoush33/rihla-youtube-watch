@@ -3,7 +3,7 @@
   "name_ar": "إسبانيا",
   "name_en": "Spain",
   "region_rihla": "جنوب أوروبا",
-  "updated": "2026-12-01",
+  "updated": "2027-01-01",
   "static": {
     "capital": {
       "value": [
@@ -34,7 +34,7 @@
     "days": null,
     "raw": "visa required",
     "source": "passport-index-dataset (ilyankou)",
-    "checked": "2026-12-01",
+    "checked": "2027-01-01",
     "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
     "official": null
   },
@@ -53,8 +53,12 @@
         "name": "Día de Andalucía"
       },
       {
-        "date": "2026-03-01",
+        "date": "2026-03-02",
         "name": "Dia de les Illes Balears"
+      },
+      {
+        "date": "2026-03-19",
+        "name": "San José"
       },
       {
         "date": "2026-04-02",
@@ -153,8 +157,16 @@
         "name": "Día de todos los Santos"
       },
       {
+        "date": "2026-11-02",
+        "name": "Día siguiente a Todos los Santos"
+      },
+      {
         "date": "2026-12-06",
         "name": "Día de la Constitución"
+      },
+      {
+        "date": "2026-12-07",
+        "name": "Lunes siguiente al Día de la Constitución Española"
       },
       {
         "date": "2026-12-08",
@@ -177,12 +189,16 @@
         "name": "Día de Reyes / Epifanía del Señor"
       },
       {
-        "date": "2027-02-28",
+        "date": "2027-03-01",
         "name": "Día de Andalucía"
       },
       {
         "date": "2027-03-01",
         "name": "Dia de les Illes Balears"
+      },
+      {
+        "date": "2027-03-19",
+        "name": "San José"
       },
       {
         "date": "2027-03-25",
@@ -253,6 +269,10 @@
         "name": "Asunción"
       },
       {
+        "date": "2027-08-16",
+        "name": "Lunes siguiente a la Asunción de la Virgen"
+      },
+      {
         "date": "2027-09-08",
         "name": "Día de Asturias"
       },
@@ -269,8 +289,16 @@
         "name": "Festividad de la Bien Aparecida"
       },
       {
+        "date": "2027-10-07",
+        "name": "Aniversario del primer Gobierno Vasco"
+      },
+      {
         "date": "2027-10-09",
         "name": "Dia de la Comunitat Valenciana"
+      },
+      {
+        "date": "2027-10-11",
+        "name": "Sustitución 15 de agosto"
       },
       {
         "date": "2027-10-12",
@@ -298,7 +326,7 @@
       }
     ],
     "source": "Nager.Date",
-    "checked": "2026-12-01"
+    "checked": "2027-01-01"
   },
   "weather": {
     "city": "غرناطة",

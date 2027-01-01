@@ -3,7 +3,7 @@
   "name_ar": "أوزباكستان",
   "name_en": "Uzbekistan",
   "region_rihla": "آسيا الوسطى",
-  "updated": "2026-12-01",
+  "updated": "2027-01-01",
   "static": {
     "capital": {
       "value": [
@@ -35,14 +35,79 @@
     "days": 90,
     "raw": "90",
     "source": "passport-index-dataset (ilyankou)",
-    "checked": "2026-12-01",
+    "checked": "2027-01-01",
     "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
     "official": null
   },
   "public_holidays": {
-    "value": [],
+    "value": [
+      {
+        "date": "2026-01-01",
+        "name": "Yangi yil"
+      },
+      {
+        "date": "2026-03-09",
+        "name": "Xotin-qizlar kuni"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Roʻza hayit"
+      },
+      {
+        "date": "2026-03-23",
+        "name": "Navroʻz bayrami"
+      },
+      {
+        "date": "2026-05-11",
+        "name": "Xotira va qadrlash kuni"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Qurbon hayit"
+      },
+      {
+        "date": "2026-09-01",
+        "name": "Mustaqillik kuni"
+      },
+      {
+        "date": "2026-10-01",
+        "name": "Oʻqituvchi va murabbiylar kuni"
+      },
+      {
+        "date": "2026-12-08",
+        "name": "Oʻzbekiston Respublikasi Konstitutsiyasi kuni"
+      },
+      {
+        "date": "2027-01-01",
+        "name": "Yangi yil"
+      },
+      {
+        "date": "2027-03-08",
+        "name": "Xotin-qizlar kuni"
+      },
+      {
+        "date": "2027-03-22",
+        "name": "Navroʻz bayrami"
+      },
+      {
+        "date": "2027-05-10",
+        "name": "Xotira va qadrlash kuni"
+      },
+      {
+        "date": "2027-09-01",
+        "name": "Mustaqillik kuni"
+      },
+      {
+        "date": "2027-10-01",
+        "name": "Oʻqituvchi va murabbiylar kuni"
+      },
+      {
+        "date": "2027-12-08",
+        "name": "Oʻzbekiston Respublikasi Konstitutsiyasi kuni"
+      }
+    ],
     "source": "Nager.Date",
-    "checked": "2026-12-01"
+    "checked": "2027-01-01"
   },
   "weather": {
     "city": "سمرقند",
@@ -52,8 +117,8 @@
       {
         "month": 1,
         "name": "يناير",
-        "tmax": 7.8,
-        "tmin": -2.9,
+        "tmax": 7.5,
+        "tmin": -3.2,
         "rain_days": 6.6,
         "rain_mm": 46,
         "fit": "غير مناسب"
@@ -61,8 +126,8 @@
       {
         "month": 2,
         "name": "فبراير",
-        "tmax": 10.7,
-        "tmin": -0.2,
+        "tmax": 10.4,
+        "tmin": -0.4,
         "rain_days": 9.8,
         "rain_mm": 62,
         "fit": "غير مناسب"
@@ -70,8 +135,8 @@
       {
         "month": 3,
         "name": "مارس",
-        "tmax": 15.7,
-        "tmin": 3.9,
+        "tmax": 15.4,
+        "tmin": 3.6,
         "rain_days": 12.4,
         "rain_mm": 108,
         "fit": "مقبول"
@@ -79,8 +144,8 @@
       {
         "month": 4,
         "name": "أبريل",
-        "tmax": 22.9,
-        "tmin": 9.8,
+        "tmax": 22.6,
+        "tmin": 9.6,
         "rain_days": 6.6,
         "rain_mm": 45,
         "fit": "ممتاز"
@@ -88,8 +153,8 @@
       {
         "month": 5,
         "name": "مايو",
-        "tmax": 28.0,
-        "tmin": 14.6,
+        "tmax": 27.7,
+        "tmin": 14.3,
         "rain_days": 6.4,
         "rain_mm": 80,
         "fit": "ممتاز"
@@ -97,8 +162,8 @@
       {
         "month": 6,
         "name": "يونيو",
-        "tmax": 34.8,
-        "tmin": 19.6,
+        "tmax": 34.5,
+        "tmin": 19.3,
         "rain_days": 1.4,
         "rain_mm": 3,
         "fit": "غير مناسب"
@@ -106,8 +171,8 @@
       {
         "month": 7,
         "name": "يوليو",
-        "tmax": 37.0,
-        "tmin": 21.9,
+        "tmax": 36.8,
+        "tmin": 21.6,
         "rain_days": 0.2,
         "rain_mm": 1,
         "fit": "غير مناسب"
@@ -115,8 +180,8 @@
       {
         "month": 8,
         "name": "أغسطس",
-        "tmax": 34.8,
-        "tmin": 19.5,
+        "tmax": 34.5,
+        "tmin": 19.2,
         "rain_days": 0.6,
         "rain_mm": 2,
         "fit": "غير مناسب"
@@ -124,8 +189,8 @@
       {
         "month": 9,
         "name": "سبتمبر",
-        "tmax": 30.5,
-        "tmin": 15.1,
+        "tmax": 30.2,
+        "tmin": 14.8,
         "rain_days": 0.6,
         "rain_mm": 2,
         "fit": "ممتاز"
@@ -133,8 +198,8 @@
       {
         "month": 10,
         "name": "أكتوبر",
-        "tmax": 22.0,
-        "tmin": 8.7,
+        "tmax": 21.7,
+        "tmin": 8.4,
         "rain_days": 5.8,
         "rain_mm": 43,
         "fit": "ممتاز"
@@ -142,8 +207,8 @@
       {
         "month": 11,
         "name": "نوفمبر",
-        "tmax": 15.4,
-        "tmin": 3.3,
+        "tmax": 15.1,
+        "tmin": 3.0,
         "rain_days": 6.6,
         "rain_mm": 47,
         "fit": "مقبول"
@@ -151,8 +216,8 @@
       {
         "month": 12,
         "name": "ديسمبر",
-        "tmax": 9.2,
-        "tmin": -0.9,
+        "tmax": 8.9,
+        "tmin": -1.2,
         "rain_days": 7.8,
         "rain_mm": 48,
         "fit": "غير مناسب"

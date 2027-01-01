@@ -3,7 +3,7 @@
   "name_ar": "الصين",
   "name_en": "China",
   "region_rihla": "شرق آسيا",
-  "updated": "2026-12-01",
+  "updated": "2027-01-01",
   "static": {
     "capital": {
       "value": [
@@ -34,7 +34,7 @@
     "days": null,
     "raw": "visa required",
     "source": "passport-index-dataset (ilyankou)",
-    "checked": "2026-12-01",
+    "checked": "2027-01-01",
     "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
     "official": null
   },
@@ -90,7 +90,7 @@
       }
     ],
     "source": "Nager.Date",
-    "checked": "2026-12-01"
+    "checked": "2027-01-01"
   },
   "weather": {
     "city": "شنغهاي",
@@ -110,7 +110,7 @@
         "month": 2,
         "name": "فبراير",
         "tmax": 10.5,
-        "tmin": 2.9,
+        "tmin": 3.0,
         "rain_days": 9.2,
         "rain_mm": 69,
         "fit": "غير مناسب"
@@ -128,7 +128,7 @@
         "month": 4,
         "name": "أبريل",
         "tmax": 21.5,
-        "tmin": 11.9,
+        "tmin": 12.0,
         "rain_days": 9.6,
         "rain_mm": 104,
         "fit": "ممتاز"
@@ -164,7 +164,7 @@
         "month": 8,
         "name": "أغسطس",
         "tmax": 33.9,
-        "tmin": 26.1,
+        "tmin": 26.2,
         "rain_days": 14.2,
         "rain_mm": 109,
         "fit": "مقبول"
@@ -200,7 +200,7 @@
         "month": 12,
         "name": "ديسمبر",
         "tmax": 11.3,
-        "tmin": 3.0,
+        "tmin": 3.1,
         "rain_days": 3.8,
         "rain_mm": 21,
         "fit": "غير مناسب"

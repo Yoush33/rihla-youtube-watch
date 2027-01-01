@@ -3,7 +3,7 @@
   "name_ar": "سنغافورة",
   "name_en": "Singapore",
   "region_rihla": "جنوب شرق آسيا",
-  "updated": "2026-12-01",
+  "updated": "2027-01-01",
   "static": {
     "capital": {
       "value": [
@@ -37,7 +37,7 @@
     "days": null,
     "raw": "visa free",
     "source": "passport-index-dataset (ilyankou)",
-    "checked": "2026-12-01",
+    "checked": "2027-01-01",
     "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
     "official": null
   },
@@ -133,7 +133,7 @@
       }
     ],
     "source": "Nager.Date",
-    "checked": "2026-12-01"
+    "checked": "2027-01-01"
   },
   "weather": {
     "city": "سنغافورة",
@@ -143,8 +143,8 @@
       {
         "month": 1,
         "name": "يناير",
-        "tmax": 29.1,
-        "tmin": 23.1,
+        "tmax": 28.9,
+        "tmin": 22.9,
         "rain_days": 25.2,
         "rain_mm": 348,
         "fit": "غير مناسب"
@@ -152,8 +152,8 @@
       {
         "month": 2,
         "name": "فبراير",
-        "tmax": 30.4,
-        "tmin": 23.2,
+        "tmax": 30.2,
+        "tmin": 23.1,
         "rain_days": 19.6,
         "rain_mm": 134,
         "fit": "مقبول"
@@ -161,8 +161,8 @@
       {
         "month": 3,
         "name": "مارس",
-        "tmax": 30.6,
-        "tmin": 23.6,
+        "tmax": 30.5,
+        "tmin": 23.5,
         "rain_days": 26.2,
         "rain_mm": 272,
         "fit": "غير مناسب"
@@ -170,8 +170,8 @@
       {
         "month": 4,
         "name": "أبريل",
-        "tmax": 30.7,
-        "tmin": 24.0,
+        "tmax": 30.6,
+        "tmin": 23.9,
         "rain_days": 28.4,
         "rain_mm": 287,
         "fit": "غير مناسب"
@@ -179,8 +179,8 @@
       {
         "month": 5,
         "name": "مايو",
-        "tmax": 30.8,
-        "tmin": 24.8,
+        "tmax": 30.6,
+        "tmin": 24.7,
         "rain_days": 26.8,
         "rain_mm": 285,
         "fit": "غير مناسب"
@@ -188,8 +188,8 @@
       {
         "month": 6,
         "name": "يونيو",
-        "tmax": 30.0,
-        "tmin": 24.6,
+        "tmax": 29.9,
+        "tmin": 24.5,
         "rain_days": 24.6,
         "rain_mm": 306,
         "fit": "غير مناسب"
@@ -197,8 +197,8 @@
       {
         "month": 7,
         "name": "يوليو",
-        "tmax": 30.1,
-        "tmin": 24.7,
+        "tmax": 30.0,
+        "tmin": 24.6,
         "rain_days": 22.4,
         "rain_mm": 211,
         "fit": "غير مناسب"
@@ -206,8 +206,8 @@
       {
         "month": 8,
         "name": "أغسطس",
-        "tmax": 29.7,
-        "tmin": 24.1,
+        "tmax": 29.5,
+        "tmin": 24.0,
         "rain_days": 27.4,
         "rain_mm": 321,
         "fit": "غير مناسب"
@@ -215,8 +215,8 @@
       {
         "month": 9,
         "name": "سبتمبر",
-        "tmax": 29.9,
-        "tmin": 24.2,
+        "tmax": 29.8,
+        "tmin": 24.1,
         "rain_days": 25.2,
         "rain_mm": 240,
         "fit": "غير مناسب"
@@ -224,8 +224,8 @@
       {
         "month": 10,
         "name": "أكتوبر",
-        "tmax": 30.5,
-        "tmin": 23.8,
+        "tmax": 30.4,
+        "tmin": 23.7,
         "rain_days": 25.8,
         "rain_mm": 273,
         "fit": "غير مناسب"
@@ -233,8 +233,8 @@
       {
         "month": 11,
         "name": "نوفمبر",
-        "tmax": 30.3,
-        "tmin": 23.6,
+        "tmax": 30.1,
+        "tmin": 23.4,
         "rain_days": 27.0,
         "rain_mm": 372,
         "fit": "غير مناسب"
@@ -242,8 +242,8 @@
       {
         "month": 12,
         "name": "ديسمبر",
-        "tmax": 29.9,
-        "tmin": 23.4,
+        "tmax": 29.7,
+        "tmin": 23.3,
         "rain_days": 27.8,
         "rain_mm": 310,
         "fit": "غير مناسب"

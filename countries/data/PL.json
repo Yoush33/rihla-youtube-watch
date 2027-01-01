@@ -3,7 +3,7 @@
   "name_ar": "بولندا",
   "name_en": "Poland",
   "region_rihla": "وسط أوروبا",
-  "updated": "2026-12-01",
+  "updated": "2027-01-01",
   "static": {
     "capital": {
       "value": [
@@ -34,7 +34,7 @@
     "days": null,
     "raw": "visa required",
     "source": "passport-index-dataset (ilyankou)",
-    "checked": "2026-12-01",
+    "checked": "2027-01-01",
     "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
     "official": null
   },
@@ -154,7 +154,7 @@
       }
     ],
     "source": "Nager.Date",
-    "checked": "2026-12-01"
+    "checked": "2027-01-01"
   },
   "weather": {
     "city": "كراكوف",
@@ -173,8 +173,8 @@
       {
         "month": 2,
         "name": "فبراير",
-        "tmax": 6.0,
-        "tmin": -1.8,
+        "tmax": 6.1,
+        "tmin": -1.7,
         "rain_days": 11.4,
         "rain_mm": 55,
         "fit": "غير مناسب"
@@ -182,7 +182,7 @@
       {
         "month": 3,
         "name": "مارس",
-        "tmax": 10.4,
+        "tmax": 10.5,
         "tmin": 0.2,
         "rain_days": 12.6,
         "rain_mm": 43,
@@ -200,8 +200,8 @@
       {
         "month": 5,
         "name": "مايو",
-        "tmax": 18.7,
-        "tmin": 8.1,
+        "tmax": 18.8,
+        "tmin": 8.2,
         "rain_days": 12.2,
         "rain_mm": 73,
         "fit": "ممتاز"
@@ -219,7 +219,7 @@
         "month": 7,
         "name": "يوليو",
         "tmax": 25.4,
-        "tmin": 15.6,
+        "tmin": 15.7,
         "rain_days": 14.8,
         "rain_mm": 122,
         "fit": "مقبول"
@@ -227,7 +227,7 @@
       {
         "month": 8,
         "name": "أغسطس",
-        "tmax": 24.8,
+        "tmax": 24.9,
         "tmin": 15.1,
         "rain_days": 13.6,
         "rain_mm": 115,
@@ -237,7 +237,7 @@
         "month": 9,
         "name": "سبتمبر",
         "tmax": 20.5,
-        "tmin": 11.3,
+        "tmin": 11.4,
         "rain_days": 12.2,
         "rain_mm": 112,
         "fit": "مقبول"
@@ -255,7 +255,7 @@
         "month": 11,
         "name": "نوفمبر",
         "tmax": 7.7,
-        "tmin": 1.5,
+        "tmin": 1.6,
         "rain_days": 10.6,
         "rain_mm": 61,
         "fit": "غير مناسب"

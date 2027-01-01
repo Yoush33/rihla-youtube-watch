@@ -3,7 +3,7 @@
   "name_ar": "إندونيسيا",
   "name_en": "Indonesia",
   "region_rihla": "جنوب شرق آسيا",
-  "updated": "2026-12-01",
+  "updated": "2027-01-01",
   "static": {
     "capital": {
       "value": [
@@ -34,7 +34,7 @@
     "days": null,
     "raw": "visa on arrival",
     "source": "passport-index-dataset (ilyankou)",
-    "checked": "2026-12-01",
+    "checked": "2027-01-01",
     "status": "مؤشر — تحقق من الموقع الرسمي قبل الحجز",
     "official": null
   },
@@ -45,12 +45,32 @@
         "name": "Tahun Baru Masehi"
       },
       {
+        "date": "2026-01-16",
+        "name": "Isra Mikraj Nabi Muhammad SAW"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "Tahun Baru Imlek"
+      },
+      {
+        "date": "2026-03-19",
+        "name": "Hari Suci Nyepi"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Idulfitri"
+      },
+      {
+        "date": "2026-03-22",
+        "name": "Idulfitri"
+      },
+      {
         "date": "2026-04-03",
-        "name": "Wafat Isa Almasih"
+        "name": "Wafat Yesus Kristus"
       },
       {
         "date": "2026-04-05",
-        "name": "Paskah"
+        "name": "Kebangkitan Yesus Kristus (Paskah)"
       },
       {
         "date": "2026-05-01",
@@ -58,31 +78,67 @@
       },
       {
         "date": "2026-05-14",
-        "name": "Kenaikan Isa Almasih"
+        "name": "Kenaikan Yesus Kristus"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Iduladha"
+      },
+      {
+        "date": "2026-05-31",
+        "name": "Hari Raya Waisak"
       },
       {
         "date": "2026-06-01",
         "name": "Hari Lahir Pancasila"
       },
       {
+        "date": "2026-06-16",
+        "name": "1 Muharam Tahun Baru Islam"
+      },
+      {
         "date": "2026-08-17",
         "name": "Hari Ulang Tahun Kemerdekaan Republik Indonesia"
       },
       {
+        "date": "2026-08-25",
+        "name": "Maulid Nabi Muhammad SAW"
+      },
+      {
         "date": "2026-12-25",
-        "name": "Hari Raya Natal"
+        "name": "Kelahiran Yesus Kristus"
       },
       {
         "date": "2027-01-01",
         "name": "Tahun Baru Masehi"
       },
       {
+        "date": "2027-01-05",
+        "name": "Isra Mikraj Nabi Muhammad SAW"
+      },
+      {
+        "date": "2027-02-06",
+        "name": "Tahun Baru Imlek"
+      },
+      {
+        "date": "2027-03-08",
+        "name": "Hari Suci Nyepi"
+      },
+      {
+        "date": "2027-03-10",
+        "name": "Idulfitri"
+      },
+      {
+        "date": "2027-03-11",
+        "name": "Idulfitri"
+      },
+      {
         "date": "2027-03-26",
-        "name": "Wafat Isa Almasih"
+        "name": "Wafat Yesus Kristus"
       },
       {
         "date": "2027-03-28",
-        "name": "Paskah"
+        "name": "Kebangkitan Yesus Kristus (Paskah)"
       },
       {
         "date": "2027-05-01",
@@ -90,11 +146,27 @@
       },
       {
         "date": "2027-05-06",
-        "name": "Kenaikan Isa Almasih"
+        "name": "Kenaikan Yesus Kristus"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Iduladha"
+      },
+      {
+        "date": "2027-05-20",
+        "name": "Hari Raya Waisak"
       },
       {
         "date": "2027-06-01",
         "name": "Hari Lahir Pancasila"
+      },
+      {
+        "date": "2027-06-06",
+        "name": "1 Muharam Tahun Baru Islam"
+      },
+      {
+        "date": "2027-08-15",
+        "name": "Maulid Nabi Muhammad SAW"
       },
       {
         "date": "2027-08-17",
@@ -102,11 +174,15 @@
       },
       {
         "date": "2027-12-25",
-        "name": "Hari Raya Natal"
+        "name": "Kelahiran Yesus Kristus"
+      },
+      {
+        "date": "2027-12-26",
+        "name": "Isra Mikraj Nabi Muhammad SAW"
       }
     ],
     "source": "Nager.Date",
-    "checked": "2026-12-01"
+    "checked": "2027-01-01"
   },
   "weather": {
     "city": "بالي",
